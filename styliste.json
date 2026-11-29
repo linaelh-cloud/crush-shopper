@@ -1,5 +1,5 @@
 {
-  "le": "2026-11-29T07:11:04Z",
+  "le": "2026-11-29T17:10:53Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -423,6 +423,16 @@
       "code": "",
       "type": "site de bons plans",
       "source": "https://www.lesavisdemilie.fr/?p=9236"
+    },
+    {
+      "marque": "Incenza",
+      "offre": "jusqu'à -50 % sur parfums, soins et maquillage",
+      "en_cours": true,
+      "debut": "",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://fr.igraal.com/codes-promo/Boutique-Parfums?parrain=To0ts"
     }
   ],
   "secours": []
