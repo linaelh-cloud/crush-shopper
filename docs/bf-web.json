@@ -95,5 +95,17 @@
     "vu_le": "2026-11-29",
     "nouveau_le": "2026-11-27"
   },
-  "_le": "2026-11-29T07:11:04Z"
+  "incenza": {
+    "marque": "Incenza",
+    "offre": "jusqu'à -50 % sur parfums, soins et maquillage",
+    "source": "https://fr.igraal.com/codes-promo/Boutique-Parfums?parrain=To0ts",
+    "type": "site de bons plans",
+    "en_cours": true,
+    "debut": "",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-11-29",
+    "nouveau_le": "2026-11-29"
+  },
+  "_le": "2026-11-29T17:10:53Z"
 }
