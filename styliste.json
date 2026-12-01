@@ -1,5 +1,5 @@
 {
-  "le": "2026-11-30T17:10:50Z",
+  "le": "2026-12-01T07:11:15Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -341,6 +341,36 @@
       "prix": "",
       "genre": "même style",
       "pourquoi": "Un nude-taupe mat dans la même veine que ta Modesty."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "Alo Yoga",
+      "nom": "Best Bet Full Zip Jacket",
+      "teinte_ou_couleur": "Espresso",
+      "lien": "https://www.aloyoga.com/fr-fr/products/w31082r-best-bet-full-zip-jacket-espresso",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Même marron espresso que ton Scholar, en veste zippée Alo"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "Weekday",
+      "nom": "Gilet zippé maille",
+      "teinte_ou_couleur": "Brown melange",
+      "lien": "https://www.zalando.fr/weekday-gilet-brown-melange-web21i067-o11.html",
+      "prix": "48 €",
+      "genre": "dupe",
+      "pourquoi": "Maille marron à col montant zippé, l'alternative abordable"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "Next",
+      "nom": "Textured Zip Through gilet",
+      "teinte_ou_couleur": "Marron",
+      "lien": "https://www.zalando.fr/next-regular-fit-textured-zip-through-gilet-brown-nx322q158-o11.html",
+      "prix": "40 €",
+      "genre": "dupe",
+      "pourquoi": "Gilet zippé texturé marron, proche du look Scholar"
     }
   ],
   "black_friday": [
@@ -357,7 +387,7 @@
     {
       "marque": "Kérastase",
       "offre": "-25 % sur une sélection de produits Kérastase (ex. Gloss Absolu) chez Sephora",
-      "en_cours": true,
+      "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-30",
       "code": "",
@@ -367,7 +397,7 @@
     {
       "marque": "ghd",
       "offre": "-25 % sur la marque ghd (hors collection Cashmere de Noël) chez Sephora",
-      "en_cours": true,
+      "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-30",
       "code": "",
@@ -397,7 +427,7 @@
     {
       "marque": "Dyson",
       "offre": "Offre sur une sélection de produits Dyson chez Sephora",
-      "en_cours": true,
+      "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-30",
       "code": "",
@@ -407,7 +437,7 @@
     {
       "marque": "ba&sh",
       "offre": "jusqu'à -50 % sur une sélection (La Vallée Village)",
-      "en_cours": true,
+      "en_cours": false,
       "debut": "2026-11-21",
       "fin": "2026-11-30",
       "code": "",
@@ -427,7 +457,7 @@
     {
       "marque": "Incenza",
       "offre": "jusqu'à -50 % sur parfums, soins et maquillage",
-      "en_cours": true,
+      "en_cours": false,
       "debut": "",
       "fin": "2026-11-30",
       "code": "",
