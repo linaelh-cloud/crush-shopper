@@ -3,14 +3,14 @@
   "mon_style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "suggestions": [
     {
-      "nom": "Lip Power rouge à lèvres crémeux - 400 Four Hundred",
-      "lien": "https://www.notino.fr/armani/beauty-lip-power-rouge-a-levres-cremeux/",
-      "photo": "https://cdn.notinoimg.com/order_2k/armani/3614272649415_01-o/lip-power___241003.jpg",
-      "prix": "36 €",
-      "marque": "Armani Beauty",
+      "nom": "Rouge G rouge à lèvres de luxe - 03 Le Nude Intense Satin",
+      "lien": "https://www.notino.fr/guerlain/rouge-g-rouge-a-levres-de-luxe/?variantId=16089021",
+      "photo": "https://cdn.notinoimg.com/order_2k/guerlain/3346470440999_01/rouge-g___240808.jpg",
+      "prix": "29,52 €",
+      "marque": "Guerlain",
       "boutique": "notino.fr",
-      "genre": "même style",
-      "raison": "Un rose-nude mauve crémeux, même élégance que ta Modesty",
+      "genre": "coup de cœur des filles",
+      "raison": "Nude satiné rosé, très porté par les fans de nudes chics",
       "choisi_par_ia": true,
       "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
       "categorie": "Beauté",
@@ -155,37 +155,9 @@
       "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
       "categorie": "Beauté",
       "statut": "dispo"
-    },
-    {
-      "nom": "Gilet zippé maille - Brown melange",
-      "lien": "https://www.zalando.fr/weekday-gilet-brown-melange-web21i067-o11.html",
-      "photo": "https://img01.ztat.net/article/spp-media-p1/44f29f72c5a84075a25b0d356f468e32/a710cd09ed7e4c7495db5c2f21102de1.jpg?imwidth=200&filter=packshot",
-      "prix": "48 €",
-      "marque": "Weekday",
-      "boutique": "zalando.fr",
-      "genre": "dupe",
-      "raison": "Maille marron à col montant zippé, l'alternative abordable · en rupture pour l'instant",
-      "choisi_par_ia": true,
-      "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "categorie": "Mode",
-      "statut": "rupture"
-    },
-    {
-      "nom": "Textured Zip Through gilet - Marron",
-      "lien": "https://www.zalando.fr/next-regular-fit-textured-zip-through-gilet-brown-nx322q158-o11.html",
-      "photo": "https://img01.ztat.net/article/spp-media-p1/a2e31f44b691481eb9e3871fc18ad385/4c8fe384983145c2bf1e5095e306aad5.jpg?imwidth=200",
-      "prix": "40 €",
-      "marque": "Next",
-      "boutique": "zalando.fr",
-      "genre": "dupe",
-      "raison": "Gilet zippé texturé marron, proche du look Scholar",
-      "choisi_par_ia": true,
-      "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "categorie": "Mode",
-      "statut": "dispo"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-01T07:11:15Z",
-  "mise_a_jour": "01/12/2026 07:14 UTC"
+  "styliste_le": "2026-12-01T17:11:30Z",
+  "mise_a_jour": "01/12/2026 17:14 UTC"
 }
