@@ -8,7 +8,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-24"
   },
   "kérastase": {
@@ -20,7 +20,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-25"
   },
   "charlotte tilbury": {
@@ -32,7 +32,7 @@
     "debut": "2026-11-23",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-26"
   },
   "dyson": {
@@ -44,7 +44,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-26"
   },
   "ghd": {
@@ -56,7 +56,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-25"
   },
   "yves rocher": {
@@ -68,7 +68,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-26"
   },
   "ba&sh": {
@@ -80,7 +80,7 @@
     "debut": "2026-11-21",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-27"
   },
   "alo yoga": {
@@ -92,7 +92,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-27"
   },
   "incenza": {
@@ -104,7 +104,7 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-29"
   },
   "histoire d'or": {
@@ -116,7 +116,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-11-30"
   },
   "mac cosmetics": {
@@ -128,7 +128,7 @@
     "debut": "2026-11-07",
     "fin": "2026-11-11",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-12-01"
   },
   "notino": {
@@ -140,8 +140,20 @@
     "debut": "2026-11-30",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-01",
+    "vu_le": "2026-12-02",
     "nouveau_le": "2026-12-01"
   },
-  "_le": "2026-12-01T17:11:30Z"
+  "claudie pierlot": {
+    "marque": "Claudie Pierlot",
+    "offre": "Jusqu'à -40 % sur une sélection d'articles (La Vallée Village)",
+    "source": "https://www.thebicestercollection.com/la-vallee-village/fr/offres/black-friday",
+    "type": "autre",
+    "en_cours": false,
+    "debut": "2026-11-21",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-02",
+    "nouveau_le": "2026-12-02"
+  },
+  "_le": "2026-12-02T07:11:12Z"
 }
