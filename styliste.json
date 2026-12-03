@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-03T07:11:08Z",
+  "le": "2026-12-03T17:10:59Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -503,6 +503,16 @@
       "code": "",
       "type": "autre",
       "source": "https://www.thebicestercollection.com/la-vallee-village/fr/offres/black-friday"
+    },
+    {
+      "marque": "La Roche-Posay",
+      "offre": "jusqu'à -30 % sur une sélection parapharmacie dont La Roche-Posay (chez Atida)",
+      "en_cours": false,
+      "debut": "2026-11-27",
+      "fin": "2026-11-29",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.atida.fr/black-week-atida"
     }
   ],
   "secours": []
