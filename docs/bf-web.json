@@ -155,5 +155,17 @@
     "vu_le": "2026-12-03",
     "nouveau_le": "2026-12-02"
   },
-  "_le": "2026-12-03T07:11:08Z"
+  "la roche-posay": {
+    "marque": "La Roche-Posay",
+    "offre": "jusqu'à -30 % sur une sélection parapharmacie dont La Roche-Posay (chez Atida)",
+    "source": "https://www.atida.fr/black-week-atida",
+    "type": "site de bons plans",
+    "en_cours": false,
+    "debut": "2026-11-27",
+    "fin": "2026-11-29",
+    "code": "",
+    "vu_le": "2026-12-03",
+    "nouveau_le": "2026-12-03"
+  },
+  "_le": "2026-12-03T17:10:59Z"
 }
