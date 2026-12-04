@@ -1,27 +1,27 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "-25 % sur tout le maquillage hors Point Rouge",
-    "source": "https://www.sephora.fr/black-friday-maquillage-25/",
+    "offre": "Parfums et coffrets parfums en promo, -25 % sur tout le maquillage (hors Point Rouge)",
+    "source": "https://www.sephora.fr/black-Friday-all/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-16",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-04",
+    "nouveau_le": "2026-12-04"
+  },
+  "kérastase": {
+    "marque": "Kérastase",
+    "offre": "-25 % sur le Genesis (chez Sephora)",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-03",
-    "nouveau_le": "2026-11-24"
-  },
-  "kérastase": {
-    "marque": "Kérastase",
-    "offre": "-25 % sur une sélection de produits Kérastase (ex. Gloss Absolu) chez Sephora",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "autre",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-03",
-    "nouveau_le": "2026-11-25"
+    "vu_le": "2026-12-04",
+    "nouveau_le": "2026-12-04"
   },
   "charlotte tilbury": {
     "marque": "Charlotte Tilbury",
@@ -167,5 +167,17 @@
     "vu_le": "2026-12-03",
     "nouveau_le": "2026-12-03"
   },
-  "_le": "2026-12-03T17:10:59Z"
+  "galeries lafayette": {
+    "marque": "Galeries Lafayette",
+    "offre": "Black Friday mode, accessoires, beauté et maison, -20 à -30 % sur une sélection",
+    "source": "https://www.galerieslafayette.com/h/blackfriday?gclsrc=aw.ds",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-23",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-04",
+    "nouveau_le": "2026-12-04"
+  },
+  "_le": "2026-12-04T07:10:54Z"
 }
