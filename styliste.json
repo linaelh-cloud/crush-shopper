@@ -1,7 +1,97 @@
 {
-  "le": "2026-12-03T17:10:59Z",
+  "le": "2026-12-04T07:10:54Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
+    {
+      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "marque": "Charlotte Tilbury",
+      "nom": "K.I.S.S.I.N.G",
+      "teinte_ou_couleur": "90s Pink",
+      "lien": "https://www.charlottetilbury.com/fr/product/hollywood-beauty-icons-90s-pink",
+      "prix": "",
+      "genre": "tendance",
+      "pourquoi": "Rose chaud satiné, même fini confortable que ta Modesty"
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "NARS",
+      "nom": "Powermatte High Intensity Lip Pencil",
+      "teinte_ou_couleur": "All Night Long",
+      "lien": "https://www.narscosmetics.fr/fr/powermatte-high-intensity-lip-pencil/999NAC0000172.html",
+      "prix": "33 €",
+      "genre": "tendance",
+      "pourquoi": "Crayon brun rosé mat, très 90s, proche de ton Cork"
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "Charlotte Tilbury",
+      "nom": "Matte Revolution",
+      "teinte_ou_couleur": "So 90s",
+      "lien": "https://www.charlottetilbury.com/fr/product/matte-revolution-so-90s",
+      "prix": "38 €",
+      "genre": "tendance",
+      "pourquoi": "Le brun mat années 90 qui revient cet hiver"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "lululemon",
+      "nom": "Define Jacket *Nulu",
+      "teinte_ou_couleur": "Olive",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/155750579.html",
+      "prix": "118 €",
+      "genre": "dupe",
+      "pourquoi": "Le classique lululemon, alternative à ta veste Alo"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "lululemon",
+      "nom": "Define Oversized Jacket *Luon",
+      "teinte_ou_couleur": "Olive",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-oversized-jacket-luon/prod20000347.html",
+      "prix": "148 €",
+      "genre": "même style",
+      "pourquoi": "Version oversize, même esprit sportswear chic"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Nike",
+      "nom": "Sportswear Oversized veste de survêtement",
+      "teinte_ou_couleur": "Medium Olive",
+      "lien": "https://www.zalando.fr/nike-sportswear-club-veste-de-survetement-medium-olivesequoiacollege-greywhite-ni122t0cp-n11.html",
+      "prix": "74,95 €",
+      "genre": "même style",
+      "pourquoi": "Veste zippée olive à col haut, budget doux"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "NN.07",
+      "nom": "Jonas Full Zip",
+      "teinte_ou_couleur": "Dusky Port",
+      "lien": "https://www.zalando.fr/nn07-jonas-full-zip-gilet-dusky-port-nn922q06l-o11.html",
+      "prix": "149 €",
+      "genre": "même style",
+      "pourquoi": "Gilet zippé maille marron, version premium"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "adidas Originals",
+      "nom": "Archive gilet zippé",
+      "teinte_ou_couleur": "Aurora Coffee",
+      "lien": "https://www.zalando.fr/adidas-originals-knitted-archive-track-top-gilet-aurora-coffee-ad121u095-o11.html",
+      "prix": "119,95 €",
+      "genre": "tendance",
+      "pourquoi": "Maille torsadée couleur café, zip double sens"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "Mango",
+      "nom": "Gilet maille",
+      "teinte_ou_couleur": "Brown",
+      "lien": "https://www.zalando.fr/mango-gilet-brown-m9121i3ma-o11.html",
+      "prix": "",
+      "genre": "dupe",
+      "pourquoi": "Gilet marron simple, look proche du Scholar Knit"
+    },
     {
       "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
       "marque": "Armani Beauty",
@@ -21,16 +111,6 @@
       "prix": "32,50 €",
       "genre": "coup de cœur des filles",
       "pourquoi": "Nude satiné rosé, très porté par les fans de nudes chics"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "Charlotte Tilbury",
-      "nom": "Matte Revolution",
-      "teinte_ou_couleur": "Pillow Talk",
-      "lien": "https://www.charlottetilbury.com/fr/product/matte-revolution-lipstick-pillowtalk",
-      "prix": "38 €",
-      "genre": "tendance",
-      "pourquoi": "Le rose nude culte, proche de ta Modesty, tenue 10 h"
     },
     {
       "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
@@ -54,16 +134,6 @@
     },
     {
       "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "NARS",
-      "nom": "Afterglow Lip Balm",
-      "teinte_ou_couleur": "Orgasm",
-      "lien": "https://www.narscosmetics.fr/fr/afterglow-lip-balm-orgasm/0607845034209.html",
-      "prix": "34 €",
-      "genre": "même style",
-      "pourquoi": "Baume teinté pêche-rosé, le côté Fleshpot en version naturelle"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
       "marque": "MAC Cosmetics",
       "nom": "M·A·Cximal Sleek Satin Lipstick",
       "teinte_ou_couleur": "Creme D'Nude",
@@ -81,16 +151,6 @@
       "prix": "29 €",
       "genre": "même style",
       "pourquoi": "Même formule que ta Fleshpot, nude pêche un peu plus chaud"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "Charlotte Tilbury",
-      "nom": "K.I.S.S.I.N.G",
-      "teinte_ou_couleur": "Nude Kate",
-      "lien": "https://www.charlottetilbury.com/fr/product/k-i-s-s-i-n-g-nude-kate",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Nude clair rosé satiné, cousin direct de ta Fleshpot"
     },
     {
       "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
@@ -114,26 +174,6 @@
     },
     {
       "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "MAC Cosmetics",
-      "nom": "Crayon à Lèvres",
-      "teinte_ou_couleur": "Chestnut",
-      "lien": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Chestnut",
-      "prix": "26 €",
-      "genre": "même style",
-      "pourquoi": "Le brun fumé le plus proche de ta Cork, même crayon"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "MAC Cosmetics",
-      "nom": "Crayon à Lèvres",
-      "teinte_ou_couleur": "Spice",
-      "lien": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Spice",
-      "prix": "26 €",
-      "genre": "même style",
-      "pourquoi": "Brun rosé cannelle, plus doux que Cork pour un effet 90s"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
       "marque": "Dior",
       "nom": "Rouge Dior Contour",
       "teinte_ou_couleur": "510 Wild Brown",
@@ -141,16 +181,6 @@
       "prix": "",
       "genre": "tendance",
       "pourquoi": "Crayon brun sans transfert 8 h, ta Cork version Dior"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "NARS",
-      "nom": "Afterglow Lip Balm",
-      "teinte_ou_couleur": "Crush",
-      "lien": "https://www.narscosmetics.fr/fr/afterglow-lip-balm/999NAC0000069.html",
-      "prix": "",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "Baume brun latte, le look 90s de Cork en version gloss"
     },
     {
       "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
@@ -183,176 +213,6 @@
       "pourquoi": "Le hoodie oversize culte d'Alo, dans ton Olive Tree"
     },
     {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Alo Yoga",
-      "nom": "Work It Bomber",
-      "teinte_ou_couleur": "Green Olive",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w4689r-work-it-bomber-green-olive",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Bomber oversize vert olive, à porter zippé ou épaules dégagées"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Alo Yoga",
-      "nom": "Cropped AloBreezy Full-Zip Hoodie",
-      "teinte_ou_couleur": "Spruce Green",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w3923r-cropped-breezy-full-zip-hoodie-spruce-green",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Zip cropped dans un vert profond, même esprit sportswear chic"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Alo Yoga",
-      "nom": "Performance On-The-Go Jacket",
-      "teinte_ou_couleur": "Green Olive",
-      "lien": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-green-olive",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Ta veste en Green Olive, plus facile à trouver en stock"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "lululemon",
-      "nom": "Define Jacket *Luon",
-      "teinte_ou_couleur": "True Navy",
-      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-luon/prod5020054.html",
-      "prix": "128 €",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "La veste zippée culte de lululemon, même coupe près du corps"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "lululemon",
-      "nom": "Define Cropped Jacket *Nulu",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.lululemon.fr/en-fr/p/define-cropped-jacket-nulu/149451420.html",
-      "prix": "128 €",
-      "genre": "même style",
-      "pourquoi": "Veste cropped Espresso, même marron que ta Scholar"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "lululemon",
-      "nom": "Define Jacket *Nulu",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/153875457.html",
-      "prix": "118 €",
-      "genre": "même style",
-      "pourquoi": "La Define classique en Espresso, très douce et zippée"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Alo Yoga",
-      "nom": "Cropped Break Line Bomber Jacket",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w4514r-cropped-break-line-bomber-jacket-espresso",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Bomber cropped Espresso, même marron profond que ta Scholar"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Alo Yoga",
-      "nom": "Cropped Gold Rush Puffer Vest",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w4639r-extreme-cropped-gold-rush-puffer-vest-espresso",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Même marron Espresso, version gilet doudoune ultra cropped"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Alo Yoga",
-      "nom": "Cropped Full Throttle Moto Jacket",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w4533r-cropped-full-throttle-moto-jacket-espresso",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Veste moto cropped Espresso, même couleur que ta Scholar"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Alo Yoga",
-      "nom": "Elemental Full-Zip Jacket",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.aloyoga.com/fr-fr/products/m4185r-elemental-full-zip-jacket-espresso",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Doudoune légère zippée Espresso pour le quotidien"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "lululemon",
-      "nom": "Define Cropped Jacket Nulu",
-      "teinte_ou_couleur": "Army green",
-      "lien": "https://www.net-a-porter.com/en-fr/shop/product/lululemon/sport/jackets/define-cropped-nulu™-jacket/46376663162981746",
-      "prix": "120 €",
-      "genre": "même style",
-      "pourquoi": "Veste zippée cropped vert olive, l'alternative lululemon à ta On-The-Go"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "NARS",
-      "nom": "Powermatte Lip Pigment",
-      "teinte_ou_couleur": "Le Freak",
-      "lien": "https://www.narscosmetics.fr/fr/powermatte-lip-pigment/0194251021621.html",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Un nude rosé pâle mat, proche de ton esprit Modesty."
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "NARS",
-      "nom": "Powermatte Lip Pigment",
-      "teinte_ou_couleur": "Bad Guy",
-      "lien": "https://www.narscosmetics.fr/fr/powermatte-lip-pigment/999NAC0000053.html",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Nude rose doux, longue tenue, très porté en ce moment."
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "Charlotte Tilbury",
-      "nom": "Lip Cheat",
-      "teinte_ou_couleur": "Foxy Brown",
-      "lien": "https://www.charlottetilbury.com/fr/product/lip-cheat-foxy-brown",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Crayon brun suédé waterproof, le cousin chic de ton Cork."
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "lululemon",
-      "nom": "Define Nulu veste zippée",
-      "teinte_ou_couleur": "Raceway Green",
-      "lien": "https://www.zalando.fr/lululemon-define-veste-de-survetement-raceway-green-lls41d0c5-m11.html",
-      "prix": "118 €",
-      "genre": "dupe",
-      "pourquoi": "Veste zippée ajustée vert olive, l'alternative lululemon à ton Alo."
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "Charlotte Tilbury",
-      "nom": "Matte Revolution",
-      "teinte_ou_couleur": "Super Model",
-      "lien": "https://www.charlottetilbury.com/fr/product/matte-revolution-lipstick-super-model",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Un nude-taupe mat dans la même veine que ta Modesty."
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Alo Yoga",
-      "nom": "Best Bet Full Zip Jacket",
-      "teinte_ou_couleur": "Espresso",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w31082r-best-bet-full-zip-jacket-espresso",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Même marron espresso que ton Scholar, en veste zippée Alo"
-    },
-    {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
       "marque": "Weekday",
       "nom": "Gilet zippé maille",
@@ -376,143 +236,33 @@
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "-25 % sur tout le maquillage hors Point Rouge",
+      "offre": "Parfums et coffrets parfums en promo, -25 % sur tout le maquillage (hors Point Rouge)",
+      "en_cours": false,
+      "debut": "2026-11-16",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.sephora.fr/black-Friday-all/"
+    },
+    {
+      "marque": "Kérastase",
+      "offre": "-25 % sur le Genesis (chez Sephora)",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-maquillage-25/"
-    },
-    {
-      "marque": "Kérastase",
-      "offre": "-25 % sur une sélection de produits Kérastase (ex. Gloss Absolu) chez Sephora",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
       "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
     },
     {
-      "marque": "ghd",
-      "offre": "-25 % sur la marque ghd (hors collection Cashmere de Noël) chez Sephora",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "Charlotte Tilbury",
-      "offre": "jusqu'à -30 % sur tout pendant le « Vendredi Fou »",
+      "marque": "Galeries Lafayette",
+      "offre": "Black Friday mode, accessoires, beauté et maison, -20 à -30 % sur une sélection",
       "en_cours": false,
       "debut": "2026-11-23",
       "fin": "",
       "code": "",
-      "type": "presse",
-      "source": "https://www.parisselectbook.com/2026/11/10/le-black-friday-beaute-2026-demarre-le-23-novembre-et-trois-maisons-concentrent-les-vraies-remises/"
-    },
-    {
-      "marque": "Yves Rocher",
-      "offre": "-50 % sur les articles de la page spéciale Black Friday",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "presse",
-      "source": "https://www.parisselectbook.com/2026/11/10/le-black-friday-beaute-2026-demarre-le-23-novembre-et-trois-maisons-concentrent-les-vraies-remises/"
-    },
-    {
-      "marque": "Dyson",
-      "offre": "Offre sur une sélection de produits Dyson chez Sephora",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "ba&sh",
-      "offre": "jusqu'à -50 % sur une sélection (La Vallée Village)",
-      "en_cours": false,
-      "debut": "2026-11-21",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.thebicestercollection.com/la-vallee-village/fr/offres/black-friday"
-    },
-    {
-      "marque": "Alo Yoga",
-      "offre": "-10 % sur tout le catalogue pour les nouveaux clients (code parrainage)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.lesavisdemilie.fr/?p=9236"
-    },
-    {
-      "marque": "Incenza",
-      "offre": "jusqu'à -50 % sur parfums, soins et maquillage",
-      "en_cours": false,
-      "debut": "",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://fr.igraal.com/codes-promo/Boutique-Parfums?parrain=To0ts"
-    },
-    {
-      "marque": "Histoire d'Or",
-      "offre": "jusqu'à -50 % sur une sélection (Black Friday 2026), livraison offerte",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
       "type": "site de la marque",
-      "source": "https://www.histoiredor.com/fr_FR/black-friday/"
-    },
-    {
-      "marque": "MAC Cosmetics",
-      "offre": "Sélection de maquillage MAC à 14 € pièce (Black November 2026)",
-      "en_cours": false,
-      "debut": "2026-11-07",
-      "fin": "2026-11-11",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992"
-    },
-    {
-      "marque": "Notino",
-      "offre": "Cyber Monday : promotions sur les produits électriques (lundi 30 novembre)",
-      "en_cours": false,
-      "debut": "2026-11-30",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.notino.fr/cyber-monday/"
-    },
-    {
-      "marque": "Claudie Pierlot",
-      "offre": "Jusqu'à -40 % sur une sélection d'articles (La Vallée Village)",
-      "en_cours": false,
-      "debut": "2026-11-21",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.thebicestercollection.com/la-vallee-village/fr/offres/black-friday"
-    },
-    {
-      "marque": "La Roche-Posay",
-      "offre": "jusqu'à -30 % sur une sélection parapharmacie dont La Roche-Posay (chez Atida)",
-      "en_cours": false,
-      "debut": "2026-11-27",
-      "fin": "2026-11-29",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.atida.fr/black-week-atida"
+      "source": "https://www.galerieslafayette.com/h/blackfriday?gclsrc=aw.ds"
     }
   ],
   "secours": []
