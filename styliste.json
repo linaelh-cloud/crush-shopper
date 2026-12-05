@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-05T07:10:35Z",
+  "le": "2026-12-05T17:10:35Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -231,6 +231,36 @@
       "prix": "40 €",
       "genre": "dupe",
       "pourquoi": "Gilet zippé texturé marron, proche du look Scholar"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Nike",
+      "nom": "Sportswear veste coupe-vent zippée",
+      "teinte_ou_couleur": "Light Army / Medium Olive",
+      "lien": "https://www.zalando.fr/nike-sportswear-veste-legere-light-armymedium-oliveblack-ni122t0cb-m11.html",
+      "prix": "72 €",
+      "genre": "même style",
+      "pourquoi": "Même vert olive sportswear, plus léger pour mi-saison"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "Massimo Dutti",
+      "nom": "Zip-up gilet maille",
+      "teinte_ou_couleur": "Dark Brown",
+      "lien": "https://www.zalando.fr/massimo-dutti-gilet-dark-brown-m3i22q0o9-o11.html",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Le brun chocolat de ton Espresso, version chic zippée"
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "NYX Professional Makeup",
+      "nom": "Suede Matte Lip Liner",
+      "teinte_ou_couleur": "brun nude",
+      "lien": "https://www.notino.fr/nyx-professional-makeup/suede-matte-lip-liner/",
+      "prix": "",
+      "genre": "dupe",
+      "pourquoi": "Crayon brun nude mat abordable, esprit Cork"
     }
   ],
   "black_friday": [
