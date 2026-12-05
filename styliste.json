@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-04T17:10:21Z",
+  "le": "2026-12-05T07:10:35Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -263,6 +263,36 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.galerieslafayette.com/h/blackfriday?gclsrc=aw.ds"
+    },
+    {
+      "marque": "Charlotte Tilbury",
+      "offre": "-50 % sur une sélection de produits (offre relayée par Dealabs)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.dealabs.com/bons-plans/50-sur-des-produits-charlotte-tillbury-offres-11-3460622"
+    },
+    {
+      "marque": "MAC Cosmetics",
+      "offre": "Sélection de maquillage à 14 €",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992"
+    },
+    {
+      "marque": "Kiko Milano",
+      "offre": "3 achetés = 3 offerts (Cyber Monday)",
+      "en_cours": false,
+      "debut": "2026-11-30",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.kikocosmetics.com/fr-fr/promo/cyber-monday/"
     }
   ],
   "secours": []
