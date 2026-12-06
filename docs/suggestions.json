@@ -45,18 +45,18 @@
       "statut": "dispo"
     },
     {
-      "nom": "Define Jacket *Nulu - Olive",
-      "lien": "https://www.lululemon.fr/en-fr/p/155750579.html",
-      "photo": "https://images.lululemon.com/is/image/lululemon/FPO",
-      "prix": "118 €",
+      "nom": "Define Oversized Jacket *Luon - Olive",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-oversized-jacket-luon/prod20000347.html",
+      "photo": "https://images.lululemon.com/is/image/lululemon/LW3JCJS_071150_1?size=800,800",
+      "prix": "148 €",
       "marque": "lululemon",
       "boutique": "lululemon.fr",
-      "genre": "dupe",
-      "raison": "Le classique lululemon, alternative à ta veste Alo",
+      "genre": "même style",
+      "raison": "Version oversize, même esprit sportswear chic",
       "choisi_par_ia": true,
       "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
       "categorie": "Mode",
-      "statut": "dispo"
+      "statut": "inconnu"
     },
     {
       "nom": "Sportswear Oversized veste de survêtement - Medium Olive",
@@ -186,6 +186,6 @@
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-05T17:10:35Z",
-  "mise_a_jour": "05/12/2026 17:12 UTC"
+  "styliste_le": "2026-12-06T07:10:24Z",
+  "mise_a_jour": "06/12/2026 07:14 UTC"
 }
