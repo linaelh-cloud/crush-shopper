@@ -1,15 +1,15 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "Parfums et coffrets parfums en promo, -25 % sur tout le maquillage (hors Point Rouge)",
-    "source": "https://www.sephora.fr/black-Friday-all/",
+    "offre": "-25 % sur tout le maquillage hors Point Rouge",
+    "source": "https://www.sephora.fr/black-friday-maquillage-25/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
-    "fin": "2026-11-30",
+    "fin": "2026-11-29",
     "code": "",
     "vu_le": "2026-12-06",
-    "nouveau_le": "2026-12-04"
+    "nouveau_le": "2026-12-06"
   },
   "kérastase": {
     "marque": "Kérastase",
@@ -191,5 +191,5 @@
     "vu_le": "2026-12-06",
     "nouveau_le": "2026-12-05"
   },
-  "_le": "2026-12-06T07:10:24Z"
+  "_le": "2026-12-06T17:11:05Z"
 }
