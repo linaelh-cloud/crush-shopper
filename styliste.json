@@ -1,216 +1,136 @@
 {
-  "le": "2026-12-06T07:10:24Z",
+  "le": "2026-12-06T17:11:05Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
       "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
       "marque": "Charlotte Tilbury",
-      "nom": "K.I.S.S.I.N.G",
-      "teinte_ou_couleur": "90s Pink",
-      "lien": "https://www.charlottetilbury.com/fr/product/hollywood-beauty-icons-90s-pink",
+      "nom": "Hollywood Beauty Icons",
+      "teinte_ou_couleur": "Icon Baby",
+      "lien": "https://www.charlottetilbury.com/fr/product/hollywood-beauty-icons-icon-baby",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Nude rosé satiné, même finition que ta Modesty."
+    },
+    {
+      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "marque": "Yves Saint Laurent",
+      "nom": "Rouge Pur Couture x Zoë Kravitz",
+      "teinte_ou_couleur": "Honey's Nude 125",
+      "lien": "https://www.yslbeauty.fr/maquillage/maquillage-levres/rouge-a-levres/rouge-pur-couture-x-zoe-kravitz/WW-50460YSL.html",
       "prix": "",
       "genre": "tendance",
-      "pourquoi": "Rose chaud satiné, même fini confortable que ta Modesty"
+      "pourquoi": "Nude rosé satiné irisé, très désirable en ce moment."
+    },
+    {
+      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "marque": "Dior",
+      "nom": "Rouge Dior",
+      "teinte_ou_couleur": "100 Nude Look",
+      "lien": "https://www.dior.com/en_int/beauty/products/rouge-dior-Y0172009.html",
+      "prix": "",
+      "genre": "coup de cœur des filles",
+      "pourquoi": "Beige rosé satiné, dans ta marque aimée Dior."
+    },
+    {
+      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
+      "marque": "NARS",
+      "nom": "Explicit Lipstick",
+      "teinte_ou_couleur": "Bare It All 820",
+      "lien": "https://www.narscosmetics.fr/fr/explicit-lipstick/0194251137940.html",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Nude rose froid, voisin de Fleshpot."
+    },
+    {
+      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
+      "marque": "Yves Saint Laurent",
+      "nom": "Rouge Pur Couture Satin Radiance",
+      "teinte_ou_couleur": "N5 Tribute Nude",
+      "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-satin-radiance-rouge-a-levres-effet-hydratant/",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Nude satiné confortable, proche du beige rosé de Fleshpot."
     },
     {
       "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
       "marque": "NARS",
       "nom": "Powermatte High Intensity Lip Pencil",
-      "teinte_ou_couleur": "All Night Long",
+      "teinte_ou_couleur": "172 All Night Long",
       "lien": "https://www.narscosmetics.fr/fr/powermatte-high-intensity-lip-pencil/999NAC0000172.html",
       "prix": "33 €",
-      "genre": "tendance",
-      "pourquoi": "Crayon brun rosé mat, très 90s, proche de ton Cork"
+      "genre": "dupe",
+      "pourquoi": "Crayon brun rosé 90s, tenue 12h, comme ta Cork."
     },
     {
       "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
       "marque": "Charlotte Tilbury",
-      "nom": "Matte Revolution",
-      "teinte_ou_couleur": "So 90s",
-      "lien": "https://www.charlottetilbury.com/fr/product/matte-revolution-so-90s",
-      "prix": "38 €",
+      "nom": "Lip Cheat Contour Duo",
+      "teinte_ou_couleur": "Tan",
+      "lien": "https://www.charlottetilbury.com/fr/product/lip-cheat-contour-duo-tan",
+      "prix": "",
       "genre": "tendance",
-      "pourquoi": "Le brun mat années 90 qui revient cet hiver"
+      "pourquoi": "Duo brun nude, le contour 90s qui revient."
     },
     {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "lululemon",
-      "nom": "Define Jacket *Nulu",
-      "teinte_ou_couleur": "Olive",
-      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/155750579.html",
-      "prix": "118 €",
-      "genre": "dupe",
-      "pourquoi": "Le classique lululemon, alternative à ta veste Alo"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "lululemon",
-      "nom": "Define Oversized Jacket *Luon",
-      "teinte_ou_couleur": "Olive",
-      "lien": "https://www.lululemon.fr/en-fr/p/define-oversized-jacket-luon/prod20000347.html",
-      "prix": "148 €",
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "MAC Cosmetics",
+      "nom": "Crayon à Lèvres",
+      "teinte_ou_couleur": "Oak",
+      "lien": "https://www.maccosmetics.fr/product/crayon-a-levres?shade=Oak",
+      "prix": "26 €",
       "genre": "même style",
-      "pourquoi": "Version oversize, même esprit sportswear chic"
+      "pourquoi": "Le beige-brun best-seller MAC, plus doux que Cork."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "lululemon",
+      "nom": "Define Nulu",
+      "teinte_ou_couleur": "Raceway Green",
+      "lien": "https://www.zalando.fr/lululemon-define-veste-de-survetement-raceway-green-lls41d0c5-m11.html",
+      "prix": "128 €",
+      "genre": "même style",
+      "pourquoi": "Veste zippée cropped, ta marque aimée, vert profond."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
       "marque": "Nike",
-      "nom": "Sportswear Oversized veste de survêtement",
-      "teinte_ou_couleur": "Medium Olive",
-      "lien": "https://www.zalando.fr/nike-sportswear-club-veste-de-survetement-medium-olivesequoiacollege-greywhite-ni122t0cp-n11.html",
-      "prix": "74,95 €",
+      "nom": "Sportswear veste coupe-vent",
+      "teinte_ou_couleur": "Light Army / Medium Olive",
+      "lien": "https://www.zalando.fr/nike-sportswear-veste-legere-light-armymedium-oliveblack-ni122t0cb-m11.html",
+      "prix": "71,95 €",
       "genre": "même style",
-      "pourquoi": "Veste zippée olive à col haut, budget doux"
+      "pourquoi": "Même vert olive, version plus légère."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "On",
+      "nom": "Veste de running",
+      "teinte_ou_couleur": "Spirulina Olive",
+      "lien": "https://www.zalando.fr/on-veste-de-running-spirulina-olive-onm41f007-m11.html",
+      "prix": "240 €",
+      "genre": "coup de cœur des filles",
+      "pourquoi": "Olive technique premium, col haut comme ta veste Alo."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "NN.07",
-      "nom": "Jonas Full Zip",
-      "teinte_ou_couleur": "Dusky Port",
-      "lien": "https://www.zalando.fr/nn07-jonas-full-zip-gilet-dusky-port-nn922q06l-o11.html",
+      "marque": "Massimo Dutti",
+      "nom": "Zip-up gilet cachemire",
+      "teinte_ou_couleur": "Dark Brown",
+      "lien": "https://www.zalando.fr/massimo-dutti-gilet-dark-brown-m3i22q0o9-o11.html",
       "prix": "149 €",
       "genre": "même style",
-      "pourquoi": "Gilet zippé maille marron, version premium"
+      "pourquoi": "Maille zippée marron foncé, très espresso."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "adidas Originals",
-      "nom": "Archive gilet zippé",
-      "teinte_ou_couleur": "Aurora Coffee",
-      "lien": "https://www.zalando.fr/adidas-originals-knitted-archive-track-top-gilet-aurora-coffee-ad121u095-o11.html",
-      "prix": "119,95 €",
-      "genre": "tendance",
-      "pourquoi": "Maille torsadée couleur café, zip double sens"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Mango",
-      "nom": "Gilet maille",
+      "marque": "Massimo Dutti",
+      "nom": "Zip-up knit à capuche",
       "teinte_ou_couleur": "Brown",
-      "lien": "https://www.zalando.fr/mango-gilet-brown-m9121i3ma-o11.html",
-      "prix": "",
-      "genre": "dupe",
-      "pourquoi": "Gilet marron simple, look proche du Scholar Knit"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "Armani Beauty",
-      "nom": "Lip Power rouge à lèvres crémeux",
-      "teinte_ou_couleur": "400 Four Hundred",
-      "lien": "https://www.notino.fr/armani/beauty-lip-power-rouge-a-levres-cremeux/",
-      "prix": "31,50 €",
-      "genre": "même style",
-      "pourquoi": "Un rose-nude mauve crémeux, même élégance que ta Modesty"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "Guerlain",
-      "nom": "Rouge G rouge à lèvres de luxe",
-      "teinte_ou_couleur": "03 Le Nude Intense Satin",
-      "lien": "https://www.notino.fr/guerlain/rouge-g-rouge-a-levres-de-luxe/?variantId=16089021",
-      "prix": "32,50 €",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "Nude satiné rosé, très porté par les fans de nudes chics"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "NARS",
-      "nom": "Afterglow Lip Balm",
-      "teinte_ou_couleur": "Dolce Vita",
-      "lien": "https://www.narscosmetics.fr/fr/dolce-vita-afterglow-lip-balm/0607845013563.html",
-      "prix": "35 €",
-      "genre": "même style",
-      "pourquoi": "Baume rose poudré, la version fondante de ta Modesty"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "marque": "Yves Saint Laurent",
-      "nom": "Rouge Pur Couture",
-      "teinte_ou_couleur": "N10 Nude Stiletto",
-      "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-rouge-a-levres/",
-      "prix": "",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "Nude satiné chic, 16 h de tenue, même esprit que Modesty"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "MAC Cosmetics",
-      "nom": "M·A·Cximal Sleek Satin Lipstick",
-      "teinte_ou_couleur": "Creme D'Nude",
-      "lien": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Creme%20D'Nude",
-      "prix": "29 €",
-      "genre": "même style",
-      "pourquoi": "Même formule satinée que ta Fleshpot, beige rosé plus doux"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "MAC Cosmetics",
-      "nom": "M·A·Cximal Sleek Satin Lipstick",
-      "teinte_ou_couleur": "Peachstock",
-      "lien": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Peachstock",
-      "prix": "29 €",
-      "genre": "même style",
-      "pourquoi": "Même formule que ta Fleshpot, nude pêche un peu plus chaud"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "Yves Saint Laurent",
-      "nom": "Rouge Pur Couture",
-      "teinte_ou_couleur": "N5 Tribute Nude",
-      "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-rouge-a-levres/",
-      "prix": "",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "Nude satiné beige rosé, ultra porté, même famille que Fleshpot"
-    },
-    {
-      "pour_url": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
-      "marque": "Dior",
-      "nom": "Rouge Dior (recharge)",
-      "teinte_ou_couleur": "100 Nude Look",
-      "lien": "https://www.dior.com/fr_fr/products/beauty-Y0996177-rouge-dior-la-recharge-recharge-de-rouge-a-levres-aux-4-finis-couture-satin-mat-metallique-nouveau-velours",
+      "lien": "https://www.zalando.fr/massimo-dutti-sweat-zippe-brown-m3i22s05t-o11.html",
       "prix": "",
       "genre": "même style",
-      "pourquoi": "Beige doux avec une pointe de rose, ta Fleshpot en version Dior"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "Dior",
-      "nom": "Rouge Dior Contour",
-      "teinte_ou_couleur": "510 Wild Brown",
-      "lien": "https://www.dior.com/fr_fr/products/beauty-Y0771350-dior-contour-crayon-contour-des-levres-sans-transfert-couleur-couture-intense-longue-tenue",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Crayon brun sans transfert 8 h, ta Cork version Dior"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "Lisa Eldridge",
-      "nom": "Sculpt and Shade Lip Pencil",
-      "teinte_ou_couleur": "2N Medium Cork",
-      "lien": "https://www.lisaeldridge.com/products/sculpt-and-shade-lip-pencil-shade-2n",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Brun liège aux sous-tons neutres, très proche de Cork"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Alo Yoga",
-      "nom": "Cropped Fan Favorite Full Zip Jacket",
-      "teinte_ou_couleur": "Olive Tree",
-      "lien": "https://www.aloyoga.com/fr-fr/products/w4778r-cropped-fan-favorite-full-zip-jacket-olive-tree",
-      "prix": "",
-      "genre": "même style",
-      "pourquoi": "Même vert Olive Tree que ta veste, en coupe cropped"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Alo Yoga",
-      "nom": "Accolade Full Zip Hoodie",
-      "teinte_ou_couleur": "Olive Tree",
-      "lien": "https://www.aloyoga.com/fr-fr/products/u3041rg-accolade-full-zip-hoodie-olive-tree",
-      "prix": "",
-      "genre": "coup de cœur des filles",
-      "pourquoi": "Le hoodie oversize culte d'Alo, dans ton Olive Tree"
+      "pourquoi": "Maille zippée marron avec capuche, cosy."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
@@ -220,7 +140,7 @@
       "lien": "https://www.zalando.fr/weekday-gilet-brown-melange-web21i067-o11.html",
       "prix": "48 €",
       "genre": "dupe",
-      "pourquoi": "Maille marron à col montant zippé, l'alternative abordable"
+      "pourquoi": "Gilet marron zippé, alternative abordable."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
@@ -230,109 +150,29 @@
       "lien": "https://www.zalando.fr/next-regular-fit-textured-zip-through-gilet-brown-nx322q158-o11.html",
       "prix": "40 €",
       "genre": "dupe",
-      "pourquoi": "Gilet zippé texturé marron, proche du look Scholar"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
-      "marque": "Nike",
-      "nom": "Sportswear veste coupe-vent zippée",
-      "teinte_ou_couleur": "Light Army / Medium Olive",
-      "lien": "https://www.zalando.fr/nike-sportswear-veste-legere-light-armymedium-oliveblack-ni122t0cb-m11.html",
-      "prix": "72 €",
-      "genre": "même style",
-      "pourquoi": "Même vert olive sportswear, plus léger pour mi-saison"
+      "pourquoi": "Maille texturée marron, zip double sens."
     },
     {
       "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Massimo Dutti",
-      "nom": "Zip-up gilet maille",
-      "teinte_ou_couleur": "Dark Brown",
-      "lien": "https://www.zalando.fr/massimo-dutti-gilet-dark-brown-m3i22q0o9-o11.html",
+      "marque": "NN.07",
+      "nom": "Jonas Full Zip",
+      "teinte_ou_couleur": "Dusky Port",
+      "lien": "https://www.zalando.fr/nn07-jonas-full-zip-gilet-dusky-port-nn922q06l-o11.html",
       "prix": "",
-      "genre": "même style",
-      "pourquoi": "Le brun chocolat de ton Espresso, version chic zippée"
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "NYX Professional Makeup",
-      "nom": "Suede Matte Lip Liner",
-      "teinte_ou_couleur": "brun nude",
-      "lien": "https://www.notino.fr/nyx-professional-makeup/suede-matte-lip-liner/",
-      "prix": "",
-      "genre": "dupe",
-      "pourquoi": "Crayon brun nude mat abordable, esprit Cork"
-    },
-    {
-      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "marque": "Bluemarble",
-      "nom": "Zipped gilet en maille",
-      "teinte_ou_couleur": "Ebony Brown",
-      "lien": "https://www.zalando.fr/bluemarble-zipped-gilet-ebony-brown-bxb22q001-k11.html",
-      "prix": "396 €",
-      "genre": "même style",
-      "pourquoi": "Gilet maille zippé col montant, brun profond proche de ton Espresso"
+      "genre": "tendance",
+      "pourquoi": "Maille zippée brun prune, look scandinave."
     }
   ],
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "Parfums et coffrets parfums en promo, -25 % sur tout le maquillage (hors Point Rouge)",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
-    },
-    {
-      "marque": "Kérastase",
-      "offre": "-25 % sur le Genesis (chez Sephora)",
+      "offre": "-25 % sur tout le maquillage hors Point Rouge",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "Galeries Lafayette",
-      "offre": "Black Friday mode, accessoires, beauté et maison, -20 à -30 % sur une sélection",
-      "en_cours": false,
-      "debut": "2026-11-23",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.galerieslafayette.com/h/blackfriday?gclsrc=aw.ds"
-    },
-    {
-      "marque": "Charlotte Tilbury",
-      "offre": "-50 % sur une sélection de produits (offre relayée par Dealabs)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.dealabs.com/bons-plans/50-sur-des-produits-charlotte-tillbury-offres-11-3460622"
-    },
-    {
-      "marque": "MAC Cosmetics",
-      "offre": "Sélection de maquillage à 14 €",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992"
-    },
-    {
-      "marque": "Kiko Milano",
-      "offre": "3 achetés = 3 offerts (Cyber Monday)",
-      "en_cours": false,
-      "debut": "2026-11-30",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.kikocosmetics.com/fr-fr/promo/cyber-monday/"
+      "source": "https://www.sephora.fr/black-friday-maquillage-25/"
     }
   ],
   "secours": []
