@@ -129,20 +129,6 @@
       "statut": "dispo"
     },
     {
-      "nom": "Powder Kiss Hazy Matte Lipstick - Teddy 2.0",
-      "lien": "https://www.notino.fr/mac-cosmetics/powder-kiss-hazy-matte-rouge-a-levres-mat/p-16350193/",
-      "photo": "https://cdn.notinoimg.com/order_2k/mac_cosmetics/773602746538_01-o/powder-kiss-hazy-matte___251201.jpg",
-      "prix": "21,75 €",
-      "marque": "MAC Cosmetics",
-      "boutique": "notino.fr",
-      "genre": "coup de cœur des filles",
-      "raison": "Rose beige poudré, un peu plus brun que ta Modesty.",
-      "choisi_par_ia": true,
-      "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
-      "categorie": "Beauté",
-      "statut": "dispo"
-    },
-    {
       "nom": "Afterglow Sensual Shine Lipstick - Breathless 200 Rose Nude",
       "lien": "https://www.narscosmetics.fr/fr/afterglow-sensual-shine-lipstick/0194251133676.html",
       "photo": "https://www.narscosmetics.fr/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_NARS/default/dwc740057e/hi-res/999NAC0000154/NARS_SP26_DeeplyBloomingCollection_PDPCrop_AfterglowSensualShineLipstick_SoldierSwatch_DOLCEVITA_GLBL.jpg?sw=350&sh=350&sm=fit",
@@ -155,9 +141,23 @@
       "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
       "categorie": "Beauté",
       "statut": "rupture"
+    },
+    {
+      "nom": "Rouge Dior - 300 Nude Style (velvet)",
+      "lien": "https://www.notino.fr/dior/rouge-dior-rouge-a-levres-longue-tenue-rechargeable-6966020/",
+      "photo": "https://cdn.notinoimg.com/order_2k/dior/3348901659000_01/rouge-dior___231219.jpg",
+      "prix": "49,90 €",
+      "marque": "Dior",
+      "boutique": "notino.fr",
+      "genre": "même style",
+      "raison": "Nude velours couture, dans la même veine douce que ta Modesty.",
+      "choisi_par_ia": true,
+      "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "categorie": "Beauté",
+      "statut": "dispo"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-07T07:10:55Z",
-  "mise_a_jour": "07/12/2026 07:12 UTC"
+  "styliste_le": "2026-12-07T17:11:25Z",
+  "mise_a_jour": "07/12/2026 17:13 UTC"
 }
