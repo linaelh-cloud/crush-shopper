@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-07T17:11:25Z",
+  "le": "2026-12-08T07:10:28Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons terre et olive, en coupe cropped.",
   "idees": [
     {
@@ -201,6 +201,16 @@
       "prix": "29,99 €",
       "genre": "dupe",
       "pourquoi": "Gilet zippé marron foncé abordable, même vibe que ton Scholar."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Under Armour",
+      "nom": "CLOUDSTRIKE veste coupe-vent",
+      "teinte_ou_couleur": "Warm Olive / White",
+      "lien": "https://www.zalando.fr/under-armour-cloudstrike-jacket-veste-hardshell-warm-olivewhite-un242f0b6-m11.html",
+      "prix": "54,95 €",
+      "genre": "même style",
+      "pourquoi": "Veste technique vert olive, même esprit sport que ta On-The-Go."
     }
   ],
   "black_friday": [
@@ -253,6 +263,16 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.galerieslafayette.com/t/black-friday"
+    },
+    {
+      "marque": "Alo Yoga",
+      "offre": "-30 % sur tout le site",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.aloyoga.com/fr-fr/blogs/alo-blog"
     }
   ],
   "secours": []
