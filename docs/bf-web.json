@@ -1,27 +1,27 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "-25 % sur tout le maquillage hors Point Rouge",
-    "source": "https://www.sephora.fr/black-friday-maquillage-25/",
+    "offre": "-25 % sur tout le maquillage (hors Point Rouge)",
+    "source": "https://www.sephora.fr/black-friday-maquillage/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-08",
-    "nouveau_le": "2026-12-06"
+    "vu_le": "2026-12-09",
+    "nouveau_le": "2026-12-09"
   },
   "kérastase": {
     "marque": "Kérastase",
-    "offre": "-25 % sur les soins cheveux chez Sephora",
+    "offre": "-25 % sur une sélection chez Sephora",
     "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-08",
-    "nouveau_le": "2026-12-07"
+    "vu_le": "2026-12-09",
+    "nouveau_le": "2026-12-09"
   },
   "charlotte tilbury": {
     "marque": "Charlotte Tilbury",
@@ -73,15 +73,15 @@
   },
   "dyson": {
     "marque": "Dyson",
-    "offre": "Sélection de produits Dyson en promotion chez Sephora",
+    "offre": "Airwrap i.d à 449 € au lieu de 549 € chez Sephora",
     "source": "https://www.sephora.fr/black-friday-dyson/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-08",
-    "nouveau_le": "2026-12-07"
+    "vu_le": "2026-12-09",
+    "nouveau_le": "2026-12-09"
   },
   "alo yoga": {
     "marque": "Alo Yoga",
@@ -95,5 +95,5 @@
     "vu_le": "2026-12-08",
     "nouveau_le": "2026-12-08"
   },
-  "_le": "2026-12-08T17:10:25Z"
+  "_le": "2026-12-09T07:11:55Z"
 }
