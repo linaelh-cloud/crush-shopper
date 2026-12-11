@@ -1,15 +1,15 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "-25 % sur le maquillage (hors Point Rouge) ; -20 % sur une sélection de marques",
+    "offre": "-25 % sur tout le maquillage (hors Point Rouge) ; -20 % Sephora Collection ; code BF26PARF = -5 % de plus sur une sélection de parfums",
     "source": "https://www.sephora.fr/black-Friday-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
-    "code": "",
+    "code": "BF26PARF",
     "vu_le": "2026-12-11",
-    "nouveau_le": "2026-12-10"
+    "nouveau_le": "2026-12-11"
   },
   "kérastase": {
     "marque": "Kérastase",
@@ -49,15 +49,15 @@
   },
   "dyson": {
     "marque": "Dyson",
-    "offre": "Airwrap i.d à 449 € au lieu de 549 € chez Sephora",
-    "source": "https://www.sephora.fr/black-friday-dyson/",
+    "offre": "Sélection de produits Dyson en promotion chez Sephora France",
+    "source": "https://www.sephora.fr/black-Friday-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-09",
-    "nouveau_le": "2026-12-09"
+    "vu_le": "2026-12-11",
+    "nouveau_le": "2026-12-11"
   },
   "alo yoga": {
     "marque": "Alo Yoga",
@@ -131,5 +131,5 @@
     "vu_le": "2026-12-11",
     "nouveau_le": "2026-12-10"
   },
-  "_le": "2026-12-11T07:10:48Z"
+  "_le": "2026-12-11T17:10:45Z"
 }
