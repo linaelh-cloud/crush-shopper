@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-11T07:10:48Z",
+  "le": "2026-12-11T17:10:45Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -151,16 +151,36 @@
       "prix": "48 €",
       "genre": "même style",
       "pourquoi": "Maille zippée brune chinée, coupe dans le ton."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "lululemon",
+      "nom": "Define Jacket Nulu",
+      "teinte_ou_couleur": "Espresso",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/prod11020158.html",
+      "prix": "118 €",
+      "genre": "même style",
+      "pourquoi": "La veste zippée près du corps de ta marque aimée, en brun espresso."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "NN.07",
+      "nom": "Jonas Full Zip gilet",
+      "teinte_ou_couleur": "Dusky Port",
+      "lien": "https://www.zalando.fr/nn07-jonas-full-zip-gilet-dusky-port-nn922q06l-o11.html",
+      "prix": "",
+      "genre": "tendance",
+      "pourquoi": "Gilet zippé marron prune, même vibe knit chic que ton Scholar."
     }
   ],
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "-25 % sur le maquillage (hors Point Rouge) ; -20 % sur une sélection de marques",
+      "offre": "-25 % sur tout le maquillage (hors Point Rouge) ; -20 % Sephora Collection ; code BF26PARF = -5 % de plus sur une sélection de parfums",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
-      "code": "",
+      "code": "BF26PARF",
       "type": "site de la marque",
       "source": "https://www.sephora.fr/black-Friday-all/"
     },
@@ -213,6 +233,16 @@
       "code": "",
       "type": "site de bons plans",
       "source": "https://fr.igraal.com/black-weekend"
+    },
+    {
+      "marque": "Dyson",
+      "offre": "Sélection de produits Dyson en promotion chez Sephora France",
+      "en_cours": false,
+      "debut": "2026-11-16",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.sephora.fr/black-Friday-all/"
     }
   ],
   "secours": []
