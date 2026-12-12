@@ -95,5 +95,17 @@
     "vu_le": "2026-12-12",
     "nouveau_le": "2026-12-10"
   },
-  "_le": "2026-12-12T07:11:33Z"
+  "kiko milano": {
+    "marque": "Kiko Milano",
+    "offre": "3 produits achetés = les 3 moins chers offerts, + bon de 20 % valable jusqu'au 15/12",
+    "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-16",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-12",
+    "nouveau_le": "2026-12-12"
+  },
+  "_le": "2026-12-12T17:10:31Z"
 }
