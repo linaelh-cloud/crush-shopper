@@ -141,9 +141,51 @@
       "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
       "categorie": "Mode",
       "statut": "rupture"
+    },
+    {
+      "nom": "Crayon à Lèvres - Chestnut",
+      "lien": "https://www.maccosmetics.fr/product/crayon-a-levres?shade=Chestnut&pr_rd_page=3",
+      "photo": "https://sdcdn.io/mc/mac_sku_M38050_1x1_0.png",
+      "prix": "26 €",
+      "marque": "M·A·C",
+      "boutique": "maccosmetics.fr",
+      "genre": "coup de cœur des filles",
+      "raison": "Le brun 90s culte, à porter sous un gloss.",
+      "choisi_par_ia": true,
+      "pour": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "categorie": "Beauté",
+      "statut": "dispo"
+    },
+    {
+      "nom": "Cropped Fan Favorite Full Zip Jacket - Olive Tree",
+      "lien": "https://www.aloyoga.com/",
+      "photo": "https://cdn.shopify.com/s/files/1/2185/2813/files/android-chrome-512x512.png?height=628&amp;pad_color=fff&amp;v=1613516115&amp;width=1200",
+      "prix": "",
+      "marque": "Alo Yoga",
+      "boutique": "aloyoga.com",
+      "genre": "même style",
+      "raison": "Même vert Olive Tree que ta veste, coupe cropped.",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "categorie": "Mode",
+      "statut": "inconnu"
+    },
+    {
+      "nom": "Veste coupe-vent (seconde main) - Olive",
+      "lien": "https://www.zalando.fr/the-north-face-veste-coupe-vent-olive-zir03l4uf-001.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/c2c1b46d1bf845d58cc9f7f1a99ac5a8/042deb608355420ca40f0c21439a609c.jpg?imwidth=200",
+      "prix": "47,90 €",
+      "marque": "The North Face",
+      "boutique": "zalando.fr",
+      "genre": "dupe",
+      "raison": "Coupe-vent olive à petit prix, très bon état. · en rupture pour l'instant",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "categorie": "Mode",
+      "statut": "rupture"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-11T17:10:45Z",
-  "mise_a_jour": "11/12/2026 17:12 UTC"
+  "styliste_le": "2026-12-12T07:11:33Z",
+  "mise_a_jour": "12/12/2026 07:14 UTC"
 }
