@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-13T07:10:21Z",
+  "le": "2026-12-13T17:10:39Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -393,6 +393,26 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.aloyoga.com/fr-fr/blogs/alo-blog"
+    },
+    {
+      "marque": "Pandora",
+      "offre": "-10 % de plus dès 3 bijoux achetés (23-30 nov), réduction en caisse sur une sélection, bagues dès 21 €",
+      "en_cours": false,
+      "debut": "2026-11-20",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://fr.pandora.net/fr/bijoux/black-friday/bagues/"
+    },
+    {
+      "marque": "Nike",
+      "offre": "Jusqu'à -40 % sur une sélection de baskets et vêtements",
+      "en_cours": true,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.nike.com/fr/w/hommes-black-friday-chaussures-2phlmznik1zy7ok"
     }
   ],
   "secours": []
