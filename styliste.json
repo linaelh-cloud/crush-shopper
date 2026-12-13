@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-12T17:10:31Z",
+  "le": "2026-12-13T07:10:21Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -383,6 +383,16 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/"
+    },
+    {
+      "marque": "Alo Yoga",
+      "offre": "-30 % sur tout le site",
+      "en_cours": false,
+      "debut": "2026-11-22",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.aloyoga.com/fr-fr/blogs/alo-blog"
     }
   ],
   "secours": []
