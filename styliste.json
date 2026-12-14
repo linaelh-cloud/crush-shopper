@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-14T07:10:43Z",
+  "le": "2026-12-14T17:10:10Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -363,6 +363,16 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.galerieslafayette.com/h/blackfriday"
+    },
+    {
+      "marque": "MAC Cosmetics",
+      "offre": "Sélection de maquillage à 14 € pièce (Black November)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992"
     }
   ],
   "secours": []
