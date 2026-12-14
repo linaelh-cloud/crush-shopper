@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-13T17:10:39Z",
+  "le": "2026-12-14T07:10:43Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -301,118 +301,68 @@
       "prix": "47,90 €",
       "genre": "dupe",
       "pourquoi": "Coupe-vent olive à petit prix, très bon état."
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "Huda Beauty",
+      "nom": "Lip Contour 2.0",
+      "teinte_ou_couleur": "Warm Brown",
+      "lien": "https://www.notino.fr/huda-beauty/lip-contour-20-crayon-contour-levres/",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Crayon brun chaud très 90s, proche de ton Cork, pour dessiner la lèvre."
     }
   ],
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "-25 % sur tout le maquillage (hors Point Rouge) ; -20 % Sephora Collection ; code BF26PARF = -5 % de plus sur une sélection de parfums",
+      "offre": "-25 % sur tout le maquillage (hors Point Rouge), jusqu'à -25 % sur les soins",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
-      "code": "BF26PARF",
+      "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
+      "source": "https://www.sephora.fr/black-friday-maquillage/"
     },
     {
-      "marque": "Kérastase",
-      "offre": "-25 % sur une sélection (sérum Genesis, Gloss Absolu) chez Sephora",
+      "marque": "Dyson",
+      "offre": "-30 % sur une sélection (ex. Supersonic à 244,30 € au lieu de 349 €), chez Sephora",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-30",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
+      "source": "https://www.sephora.fr/black-friday-dyson/"
     },
     {
-      "marque": "Olaplex",
-      "offre": "-20 % sur une sélection (N°7, coffrets) chez Sephora",
+      "marque": "ghd",
+      "offre": "-25 % sur une sélection chez Sephora (collection Cashmere exclue)",
       "en_cours": false,
       "debut": "2026-11-16",
-      "fin": "2026-11-29",
+      "fin": "2026-11-30",
       "code": "",
       "type": "site de la marque",
       "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
     },
     {
-      "marque": "Nuxe",
-      "offre": "-25 % chez pharmashopdiscount",
-      "en_cours": false,
-      "debut": "2026-11-22",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.pharmashopdiscount.com/fr/promos/blackfriday/"
-    },
-    {
-      "marque": "Caudalie",
-      "offre": "-20 % chez pharmashopdiscount",
-      "en_cours": false,
-      "debut": "2026-11-22",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "autre",
-      "source": "https://www.pharmashopdiscount.com/fr/promos/blackfriday/"
-    },
-    {
-      "marque": "Uniqlo",
-      "offre": "-30 % dès 2 produits achetés (+10 % de cashback)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://fr.igraal.com/black-weekend"
-    },
-    {
-      "marque": "Dyson",
-      "offre": "Sélection de produits Dyson en promotion chez Sephora France",
+      "marque": "Kérastase",
+      "offre": "-25 % sur une sélection (Genesis, Gloss Absolu) chez Sephora",
       "en_cours": false,
       "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
-    },
-    {
-      "marque": "Kiko Milano",
-      "offre": "3 produits achetés = les 3 moins chers offerts, + bon de 20 % valable jusqu'au 15/12",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/"
-    },
-    {
-      "marque": "Alo Yoga",
-      "offre": "-30 % sur tout le site",
-      "en_cours": false,
-      "debut": "2026-11-22",
       "fin": "",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.aloyoga.com/fr-fr/blogs/alo-blog"
+      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
     },
     {
-      "marque": "Pandora",
-      "offre": "-10 % de plus dès 3 bijoux achetés (23-30 nov), réduction en caisse sur une sélection, bagues dès 21 €",
+      "marque": "Galeries Lafayette",
+      "offre": "-30 % à -50 % sur mode et beauté, -10 % en plus sur une sélection",
       "en_cours": false,
-      "debut": "2026-11-20",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://fr.pandora.net/fr/bijoux/black-friday/bagues/"
-    },
-    {
-      "marque": "Nike",
-      "offre": "Jusqu'à -40 % sur une sélection de baskets et vêtements",
-      "en_cours": true,
-      "debut": "",
+      "debut": "2026-11-23",
       "fin": "",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.nike.com/fr/w/hommes-black-friday-chaussures-2phlmznik1zy7ok"
+      "source": "https://www.galerieslafayette.com/h/blackfriday"
     }
   ],
   "secours": []
