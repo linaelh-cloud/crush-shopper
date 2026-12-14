@@ -155,5 +155,17 @@
     "vu_le": "2026-12-14",
     "nouveau_le": "2026-12-14"
   },
-  "_le": "2026-12-14T07:10:43Z"
+  "mac cosmetics": {
+    "marque": "MAC Cosmetics",
+    "offre": "Sélection de maquillage à 14 € pièce (Black November)",
+    "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992",
+    "type": "site de bons plans",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-14",
+    "nouveau_le": "2026-12-14"
+  },
+  "_le": "2026-12-14T17:10:10Z"
 }
