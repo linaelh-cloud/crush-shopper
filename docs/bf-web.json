@@ -8,7 +8,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
   "kérastase": {
@@ -20,7 +20,7 @@
     "debut": "2026-11-16",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
   "dyson": {
@@ -32,7 +32,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
   "olaplex": {
@@ -140,7 +140,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
   "galeries lafayette": {
@@ -152,7 +152,7 @@
     "debut": "2026-11-23",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
   "mac cosmetics": {
@@ -164,8 +164,44 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-14",
+    "vu_le": "2026-12-15",
     "nouveau_le": "2026-12-14"
   },
-  "_le": "2026-12-14T17:10:10Z"
+  "huda beauty": {
+    "marque": "Huda Beauty",
+    "offre": "Pound Cake -20 % (31,92 € au lieu de 39,90 €) chez Sephora",
+    "source": "https://www.sephora.fr/black-Friday-all/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-16",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-15",
+    "nouveau_le": "2026-12-15"
+  },
+  "charlotte tilbury": {
+    "marque": "Charlotte Tilbury",
+    "offre": "2 produits iconiques pour le prix d'1 (-50 % sur le 2e)",
+    "source": "https://www.charlottetilbury.com/fr/secrets/charlotte-tilbury-2-pour-le-prix-d-1",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-15",
+    "nouveau_le": "2026-12-15"
+  },
+  "zalando": {
+    "marque": "Zalando",
+    "offre": "Vos favoris jusqu'à -70 %",
+    "source": "https://www.zalando.fr/black-friday/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-15",
+    "nouveau_le": "2026-12-15"
+  },
+  "_le": "2026-12-15T07:10:28Z"
 }
