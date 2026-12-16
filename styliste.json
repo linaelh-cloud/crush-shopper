@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-15T17:10:25Z",
+  "le": "2026-12-16T07:10:32Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -403,6 +403,36 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.zalando.fr/black-friday/"
+    },
+    {
+      "marque": "Printemps",
+      "offre": "Jusqu'à -50 % sur une sélection mode, luxe, beauté et maison",
+      "en_cours": false,
+      "debut": "2026-11-17",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.printemps.com/fr/fr/black-friday/page/288"
+    },
+    {
+      "marque": "Gymshark",
+      "offre": "Jusqu'à -50 % sur tout le site, remise minimale de 30 %",
+      "en_cours": false,
+      "debut": "2026-11-15",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://support.gymshark.com/fr/articles/18311623-gymshark-black-friday-2026-faq"
+    },
+    {
+      "marque": "Nocibé",
+      "offre": "Jusqu'à -30 % sur une sélection",
+      "en_cours": false,
+      "debut": "",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.nocibe.fr/fr/c/black-friday/28"
     }
   ],
   "secours": []
