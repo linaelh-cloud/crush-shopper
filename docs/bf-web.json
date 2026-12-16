@@ -8,7 +8,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "kérastase": {
@@ -20,7 +20,7 @@
     "debut": "2026-11-16",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "dyson": {
@@ -32,7 +32,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "olaplex": {
@@ -140,7 +140,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "galeries lafayette": {
@@ -152,7 +152,7 @@
     "debut": "2026-11-23",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "mac cosmetics": {
@@ -164,7 +164,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-14"
   },
   "huda beauty": {
@@ -176,7 +176,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-15"
   },
   "charlotte tilbury": {
@@ -188,7 +188,7 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-15"
   },
   "zalando": {
@@ -200,8 +200,44 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-15",
+    "vu_le": "2026-12-16",
     "nouveau_le": "2026-12-15"
   },
-  "_le": "2026-12-15T17:10:25Z"
+  "printemps": {
+    "marque": "Printemps",
+    "offre": "Jusqu'à -50 % sur une sélection mode, luxe, beauté et maison",
+    "source": "https://www.printemps.com/fr/fr/black-friday/page/288",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-17",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-16",
+    "nouveau_le": "2026-12-16"
+  },
+  "gymshark": {
+    "marque": "Gymshark",
+    "offre": "Jusqu'à -50 % sur tout le site, remise minimale de 30 %",
+    "source": "https://support.gymshark.com/fr/articles/18311623-gymshark-black-friday-2026-faq",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-15",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-16",
+    "nouveau_le": "2026-12-16"
+  },
+  "nocibé": {
+    "marque": "Nocibé",
+    "offre": "Jusqu'à -30 % sur une sélection",
+    "source": "https://www.nocibe.fr/fr/c/black-friday/28",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-16",
+    "nouveau_le": "2026-12-16"
+  },
+  "_le": "2026-12-16T07:10:32Z"
 }
