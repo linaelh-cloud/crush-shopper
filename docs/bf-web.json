@@ -8,7 +8,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
   },
   "kérastase": {
@@ -20,7 +20,7 @@
     "debut": "2026-11-16",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
   },
   "dyson": {
@@ -32,104 +32,8 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
-  },
-  "olaplex": {
-    "marque": "Olaplex",
-    "offre": "-20 % sur une sélection (N°7, coffrets) chez Sephora",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-29",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-10"
-  },
-  "nuxe": {
-    "marque": "Nuxe",
-    "offre": "-25 % chez pharmashopdiscount",
-    "source": "https://www.pharmashopdiscount.com/fr/promos/blackfriday/",
-    "type": "autre",
-    "en_cours": false,
-    "debut": "2026-11-22",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-10"
-  },
-  "caudalie": {
-    "marque": "Caudalie",
-    "offre": "-20 % chez pharmashopdiscount",
-    "source": "https://www.pharmashopdiscount.com/fr/promos/blackfriday/",
-    "type": "autre",
-    "en_cours": false,
-    "debut": "2026-11-22",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-10"
-  },
-  "uniqlo": {
-    "marque": "Uniqlo",
-    "offre": "-30 % dès 2 produits achetés (+10 % de cashback)",
-    "source": "https://fr.igraal.com/black-weekend",
-    "type": "site de bons plans",
-    "en_cours": false,
-    "debut": "",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-10"
-  },
-  "kiko milano": {
-    "marque": "Kiko Milano",
-    "offre": "3 produits achetés = les 3 moins chers offerts, + bon de 20 % valable jusqu'au 15/12",
-    "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-12"
-  },
-  "alo yoga": {
-    "marque": "Alo Yoga",
-    "offre": "-30 % sur tout le site",
-    "source": "https://www.aloyoga.com/fr-fr/blogs/alo-blog",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-22",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-13"
-  },
-  "pandora": {
-    "marque": "Pandora",
-    "offre": "-10 % de plus dès 3 bijoux achetés (23-30 nov), réduction en caisse sur une sélection, bagues dès 21 €",
-    "source": "https://fr.pandora.net/fr/bijoux/black-friday/bagues/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-20",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-13"
-  },
-  "nike": {
-    "marque": "Nike",
-    "offre": "Jusqu'à -40 % sur une sélection de baskets et vêtements",
-    "source": "https://www.nike.com/fr/w/hommes-black-friday-chaussures-2phlmznik1zy7ok",
-    "type": "site de la marque",
-    "en_cours": true,
-    "debut": "",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-13",
-    "nouveau_le": "2026-12-13"
   },
   "ghd": {
     "marque": "ghd",
@@ -140,7 +44,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
   },
   "galeries lafayette": {
@@ -152,7 +56,7 @@
     "debut": "2026-11-23",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
   },
   "mac cosmetics": {
@@ -164,7 +68,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-14"
   },
   "huda beauty": {
@@ -176,7 +80,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-15"
   },
   "charlotte tilbury": {
@@ -188,7 +92,7 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-15"
   },
   "zalando": {
@@ -200,7 +104,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-15"
   },
   "printemps": {
@@ -212,7 +116,7 @@
     "debut": "2026-11-17",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-16"
   },
   "gymshark": {
@@ -224,7 +128,7 @@
     "debut": "2026-11-15",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-16"
   },
   "nocibé": {
@@ -236,8 +140,8 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-16",
+    "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-16"
   },
-  "_le": "2026-12-16T17:05:37Z"
+  "_le": "2026-12-17T07:07:10Z"
 }
