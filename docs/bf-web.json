@@ -143,5 +143,17 @@
     "vu_le": "2026-12-17",
     "nouveau_le": "2026-12-16"
   },
-  "_le": "2026-12-17T07:07:10Z"
+  "kiko milano": {
+    "marque": "Kiko Milano",
+    "offre": "3 produits achetés = 3 offerts",
+    "source": "https://www.purepeople.com/article/black-friday-2026-les-meilleures-offres-beaute-soins-et-parfums-a-ne-pas-manquer-cette-annee_a556299/1",
+    "type": "presse",
+    "en_cours": false,
+    "debut": "",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-17",
+    "nouveau_le": "2026-12-17"
+  },
+  "_le": "2026-12-17T17:05:45Z"
 }

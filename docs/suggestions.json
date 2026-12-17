@@ -225,9 +225,51 @@
       "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
       "categorie": "Mode",
       "statut": "dispo"
+    },
+    {
+      "nom": "Lip Power - 503 Eccentrico",
+      "lien": "https://www.zalando.fr/armani-beauty-lip-power-rouge-a-levres-eccentrico-a4u34e00q-j17.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/9064fc0fdd9246a1bc0bc8287d5ea167/8dbfa06892b14f618b52be1cb7f2836c.jpg?imwidth=200&filter=packshot",
+      "prix": "32,05 €",
+      "marque": "Armani Beauty",
+      "boutique": "zalando.fr",
+      "genre": "même style",
+      "raison": "Nude rosé crémeux, très proche de ta Modesty.",
+      "choisi_par_ia": true,
+      "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "categorie": "Beauté",
+      "statut": "dispo"
+    },
+    {
+      "nom": "Lip Power - 214 Free",
+      "lien": "https://www.zalando.fr/armani-beauty-lip-power-rouge-a-levres-214-a4u34e00q-j27.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/0a577f7cdd474e5d85b01e62ec7c9925/1db25394fc3740fd8f1e79804e08a5c2.jpg?imwidth=200&filter=packshot",
+      "prix": "32,05 €",
+      "marque": "Armani Beauty",
+      "boutique": "zalando.fr",
+      "genre": "même style",
+      "raison": "Nude chaud sur base rosée, voisin de ta Fleshpot.",
+      "choisi_par_ia": true,
+      "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
+      "categorie": "Beauté",
+      "statut": "dispo"
+    },
+    {
+      "nom": "Veste de running légère zippée - Spirulina Olive",
+      "lien": "https://www.zalando.fr/on-veste-de-running-spirulina-olive-onm41f007-m11.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/952906c37b1b49209048366504d235ea/317c6e69686a4a52915ac34cf3004823.jpg?imwidth=200",
+      "prix": "240 €",
+      "marque": "On",
+      "boutique": "zalando.fr",
+      "genre": "même style",
+      "raison": "Veste technique zippée vert olive, l'esprit de ta On-The-Go. · en rupture pour l'instant",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "categorie": "Mode",
+      "statut": "rupture"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-17T07:07:10Z",
-  "mise_a_jour": "17/12/2026 07:09 UTC"
+  "styliste_le": "2026-12-17T17:05:45Z",
+  "mise_a_jour": "17/12/2026 17:07 UTC"
 }
