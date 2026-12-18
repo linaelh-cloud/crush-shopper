@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-17T17:05:45Z",
+  "le": "2026-12-18T07:06:09Z",
   "style": "Tu aimes les nudes rosés satinés, les bruns 90s et le sportswear chic aux tons olive et espresso, en coupe cropped.",
   "idees": [
     {
@@ -261,6 +261,16 @@
       "prix": "240 €",
       "genre": "même style",
       "pourquoi": "Veste technique zippée vert olive, l'esprit de ta On-The-Go."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "marque": "lululemon",
+      "nom": "Define Jacket *Nulu",
+      "teinte_ou_couleur": "Cranberry Brown",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/prod11020158.html",
+      "prix": "128 €",
+      "genre": "coup de cœur des filles",
+      "pourquoi": "La veste zippée brune de la saison, proche de ton espresso."
     }
   ],
   "black_friday": [
@@ -393,6 +403,16 @@
       "code": "",
       "type": "presse",
       "source": "https://www.purepeople.com/article/black-friday-2026-les-meilleures-offres-beaute-soins-et-parfums-a-ne-pas-manquer-cette-annee_a556299/1"
+    },
+    {
+      "marque": "Sandro",
+      "offre": "Journées Privilèges : jusqu'à -40 % sur une sélection femme et homme",
+      "en_cours": false,
+      "debut": "2026-11-17",
+      "fin": "2026-12-01",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://fr.sandro-paris.com/fr/journees-privileges/femme/selections/40/"
     }
   ],
   "secours": []
