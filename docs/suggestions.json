@@ -47,8 +47,8 @@
     {
       "nom": "Rouge Pur Couture - N10 Nude Stiletto",
       "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-rouge-a-levres/",
-      "photo": "https://cdn.notinoimg.com/order_2k/yves-saint-laurent/3614273945554_01-o/rouge-pur-couture___230904.jpg",
-      "prix": "43,90 €",
+      "photo": "https://cdn.notinoimg.com/order_2k/yves-saint-laurent/3614273945172_01-o/rouge-pur-couture___230904.jpg",
+      "prix": "44,90 €",
       "marque": "Yves Saint Laurent",
       "boutique": "notino.fr",
       "genre": "même style",
@@ -185,20 +185,6 @@
       "statut": "rupture"
     },
     {
-      "nom": "Ribbed Nulu Cropped Define Jacket - Roasted Brown",
-      "lien": "https://www.eu.lululemon.com/en-lu/p/define-cropped-jacket-ribbed-nulu/prod11130154.html",
-      "photo": "https://images.lululemon.com/is/image/lululemon/LW3HB6S_071150_1?size=800,800",
-      "prix": "118 €",
-      "marque": "lululemon",
-      "boutique": "eu.lululemon.com",
-      "genre": "même style",
-      "raison": "Define cropped côtelée brun torréfié, le cousin d'Alo.",
-      "choisi_par_ia": true,
-      "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
-      "categorie": "Mode",
-      "statut": "inconnu"
-    },
-    {
       "nom": "Zip Veste légère - Dark Brown",
       "lien": "https://www.zalando.fr/na-kd-zip-veste-legere-dark-brown-naa22t002-o11.html",
       "photo": "https://img01.ztat.net/article/spp-media-p1/461d2e90ce474172a73f89da8eb272e2/46987b894ecf41fb8dd4fb3b94cf8efa.jpg?imwidth=200",
@@ -270,6 +256,6 @@
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-17T17:05:45Z",
-  "mise_a_jour": "17/12/2026 17:07 UTC"
+  "styliste_le": "2026-12-18T07:06:09Z",
+  "mise_a_jour": "18/12/2026 07:08 UTC"
 }
