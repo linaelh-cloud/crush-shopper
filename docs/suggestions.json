@@ -45,6 +45,20 @@
       "statut": "dispo"
     },
     {
+      "nom": "Rouge Pur Couture - N10 Nude Stiletto",
+      "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-rouge-a-levres/",
+      "photo": "https://cdn.notinoimg.com/order_2k/yves-saint-laurent/3614273945172_01-o/rouge-pur-couture___230904.jpg",
+      "prix": "44,90 €",
+      "marque": "Yves Saint Laurent",
+      "boutique": "notino.fr",
+      "genre": "même style",
+      "raison": "Nude satiné chic, dans la même famille que ta Modesty. · en rupture pour l'instant",
+      "choisi_par_ia": true,
+      "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
+      "categorie": "Beauté",
+      "statut": "rupture"
+    },
+    {
       "nom": "Explicit Lipstick - Liaison 821",
       "lien": "https://www.narscosmetics.fr/fr/explicit-lipstick/999NAC0000221.html",
       "photo": "https://www.narscosmetics.fr/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_NARS/default/dw13fd54bd/hi-res/2025/Explicit_Lipstick/NARS_FA24_ExplicitLipstick_PDPCrop_Soldier_Open_Closed_Desirous_Sephora_US_B.jpg?sw=350&sh=350&sm=fit",
@@ -67,20 +81,6 @@
       "boutique": "maccosmetics.fr",
       "genre": "même style",
       "raison": "Brun beige doux, le best-seller à côté de ta Cork.",
-      "choisi_par_ia": true,
-      "pour": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "categorie": "Beauté",
-      "statut": "dispo"
-    },
-    {
-      "nom": "Lip Cheat Contour Duo - Medium à foncées",
-      "lien": "https://www.charlottetilbury.com/fr/product/lip-cheat-contour-duo-tan",
-      "photo": "https://images.ctfassets.net/wlke2cbybljx/ZfcpjdOvY0mymzJfZI20k/aaba7fa89dc410e44d8be4f1683aae88/LIPCONTOURDUO-TAN-OPEN.png?w=500&h=500&fit=fill&fm=jpg&bg=rgb%3Affffff",
-      "prix": "28,50 €",
-      "marque": "Charlotte Tilbury",
-      "boutique": "charlottetilbury.com",
-      "genre": "coup de cœur des filles",
-      "raison": "Duo brun suédé, le contour nude brun des filles.",
       "choisi_par_ia": true,
       "pour": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
       "categorie": "Beauté",
@@ -253,9 +253,23 @@
       "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
       "categorie": "Mode",
       "statut": "rupture"
+    },
+    {
+      "nom": "Define Jacket *Nulu - Cranberry Brown",
+      "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/prod11020158.html",
+      "photo": "https://images.lululemon.com/is/image/lululemon/LW4CFOS_071906_1?size=800,800",
+      "prix": "128 €",
+      "marque": "lululemon",
+      "boutique": "lululemon.fr",
+      "genre": "coup de cœur des filles",
+      "raison": "La veste zippée brune de la saison, proche de ton espresso.",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app",
+      "categorie": "Mode",
+      "statut": "dispo"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-18T17:05:48Z",
-  "mise_a_jour": "18/12/2026 17:07 UTC"
+  "styliste_le": "2026-12-19T07:05:35Z",
+  "mise_a_jour": "19/12/2026 07:07 UTC"
 }
