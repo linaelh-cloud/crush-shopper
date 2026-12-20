@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-19T17:05:21Z",
+  "le": "2026-12-20T07:05:33Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -276,13 +276,13 @@
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "-25 % sur tout le maquillage (hors Point Rouge), jusqu'à -25 % sur les soins",
+      "offre": "-25 % sur une sélection maquillage, soin et cheveux ; -30 % parfums",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
-      "code": "",
+      "code": "BF26PARF (-5 % sup. parfums)",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-maquillage/"
+      "source": "https://www.sephora.fr/black-Friday-all/"
     },
     {
       "marque": "Dyson",
@@ -296,7 +296,7 @@
     },
     {
       "marque": "ghd",
-      "offre": "-25 % sur une sélection chez Sephora (collection Cashmere exclue)",
+      "offre": "-25 % sur une sélection (via Sephora), hors collection Cashmere",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-30",
@@ -306,10 +306,10 @@
     },
     {
       "marque": "Kérastase",
-      "offre": "-25 % sur une sélection (Genesis, Gloss Absolu) chez Sephora",
+      "offre": "-25 % sur une sélection (via Sephora)",
       "en_cours": false,
       "debut": "2026-11-16",
-      "fin": "",
+      "fin": "2026-11-29",
       "code": "",
       "type": "site de la marque",
       "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
@@ -396,13 +396,13 @@
     },
     {
       "marque": "Kiko Milano",
-      "offre": "3 produits achetés = 3 offerts",
+      "offre": "3 produits achetés = 3 offerts (3+3) sur toute la gamme",
       "en_cours": false,
       "debut": "",
       "fin": "2026-11-30",
       "code": "",
-      "type": "presse",
-      "source": "https://www.purepeople.com/article/black-friday-2026-les-meilleures-offres-beaute-soins-et-parfums-a-ne-pas-manquer-cette-annee_a556299/1"
+      "type": "site de la marque",
+      "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/"
     },
     {
       "marque": "Sandro",
@@ -413,6 +413,16 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://fr.sandro-paris.com/fr/journees-privileges/femme/selections/40/"
+    },
+    {
+      "marque": "Olaplex",
+      "offre": "-20 % sur une sélection (via Sephora)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "2026-11-28",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
     }
   ],
   "secours": []
