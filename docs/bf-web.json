@@ -1,27 +1,27 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "-25 % sur tout le maquillage (hors Point Rouge), jusqu'à -25 % sur les soins",
-    "source": "https://www.sephora.fr/black-friday-maquillage/",
+    "offre": "-25 % sur une sélection maquillage, soin et cheveux ; -30 % parfums",
+    "source": "https://www.sephora.fr/black-Friday-all/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "2026-11-16",
+    "fin": "2026-11-29",
+    "code": "BF26PARF (-5 % sup. ",
+    "vu_le": "2026-12-20",
+    "nouveau_le": "2026-12-20"
+  },
+  "kérastase": {
+    "marque": "Kérastase",
+    "offre": "-25 % sur une sélection (via Sephora)",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-19",
-    "nouveau_le": "2026-12-14"
-  },
-  "kérastase": {
-    "marque": "Kérastase",
-    "offre": "-25 % sur une sélection (Genesis, Gloss Absolu) chez Sephora",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-19",
-    "nouveau_le": "2026-12-14"
+    "vu_le": "2026-12-20",
+    "nouveau_le": "2026-12-20"
   },
   "dyson": {
     "marque": "Dyson",
@@ -32,20 +32,20 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-14"
   },
   "ghd": {
     "marque": "ghd",
-    "offre": "-25 % sur une sélection chez Sephora (collection Cashmere exclue)",
+    "offre": "-25 % sur une sélection (via Sephora), hors collection Cashmere",
     "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
-    "nouveau_le": "2026-12-14"
+    "vu_le": "2026-12-20",
+    "nouveau_le": "2026-12-20"
   },
   "galeries lafayette": {
     "marque": "Galeries Lafayette",
@@ -56,7 +56,7 @@
     "debut": "2026-11-23",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-14"
   },
   "mac cosmetics": {
@@ -68,7 +68,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-14"
   },
   "huda beauty": {
@@ -80,7 +80,7 @@
     "debut": "2026-11-16",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-15"
   },
   "charlotte tilbury": {
@@ -92,7 +92,7 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-15"
   },
   "zalando": {
@@ -104,7 +104,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-15"
   },
   "printemps": {
@@ -116,7 +116,7 @@
     "debut": "2026-11-17",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-16"
   },
   "gymshark": {
@@ -128,7 +128,7 @@
     "debut": "2026-11-15",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-16"
   },
   "nocibé": {
@@ -140,20 +140,20 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-16"
   },
   "kiko milano": {
     "marque": "Kiko Milano",
-    "offre": "3 produits achetés = 3 offerts",
-    "source": "https://www.purepeople.com/article/black-friday-2026-les-meilleures-offres-beaute-soins-et-parfums-a-ne-pas-manquer-cette-annee_a556299/1",
-    "type": "presse",
+    "offre": "3 produits achetés = 3 offerts (3+3) sur toute la gamme",
+    "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/",
+    "type": "site de la marque",
     "en_cours": false,
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-19",
-    "nouveau_le": "2026-12-17"
+    "vu_le": "2026-12-20",
+    "nouveau_le": "2026-12-20"
   },
   "sandro": {
     "marque": "Sandro",
@@ -164,8 +164,20 @@
     "debut": "2026-11-17",
     "fin": "2026-12-01",
     "code": "",
-    "vu_le": "2026-12-19",
+    "vu_le": "2026-12-20",
     "nouveau_le": "2026-12-18"
   },
-  "_le": "2026-12-19T17:05:21Z"
+  "olaplex": {
+    "marque": "Olaplex",
+    "offre": "-20 % sur une sélection (via Sephora)",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "2026-11-28",
+    "code": "",
+    "vu_le": "2026-12-20",
+    "nouveau_le": "2026-12-20"
+  },
+  "_le": "2026-12-20T07:05:33Z"
 }
