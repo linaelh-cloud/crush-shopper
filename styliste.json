@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-21T07:05:23Z",
+  "le": "2026-12-21T17:05:33Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -91,16 +91,6 @@
       "prix": "26 €",
       "genre": "même style",
       "pourquoi": "Brun beige doux, le best-seller à côté de ta Cork."
-    },
-    {
-      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
-      "marque": "Huda Beauty",
-      "nom": "Lip Contour 2.0",
-      "teinte_ou_couleur": "Pinky Brown",
-      "lien": "https://www.notino.fr/huda-beauty/lip-contour-20-crayon-contour-levres/",
-      "prix": "",
-      "genre": "tendance",
-      "pourquoi": "Brun rosé tendance pour le look lèvres 90s."
     },
     {
       "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
@@ -443,6 +433,26 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
+    },
+    {
+      "marque": "Rare Beauty",
+      "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.sephora.fr/black-friday-exclu/"
+    },
+    {
+      "marque": "Fenty Beauty",
+      "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de la marque",
+      "source": "https://www.sephora.fr/black-friday-exclu/"
     }
   ],
   "secours": []
