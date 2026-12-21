@@ -179,5 +179,29 @@
     "vu_le": "2026-12-21",
     "nouveau_le": "2026-12-20"
   },
-  "_le": "2026-12-21T07:05:23Z"
+  "rare beauty": {
+    "marque": "Rare Beauty",
+    "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
+    "source": "https://www.sephora.fr/black-friday-exclu/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-21",
+    "nouveau_le": "2026-12-21"
+  },
+  "fenty beauty": {
+    "marque": "Fenty Beauty",
+    "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
+    "source": "https://www.sephora.fr/black-friday-exclu/",
+    "type": "site de la marque",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-21",
+    "nouveau_le": "2026-12-21"
+  },
+  "_le": "2026-12-21T17:05:33Z"
 }
