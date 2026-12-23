@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-23T07:05:30Z",
+  "le": "2026-12-23T17:05:56Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -453,6 +453,16 @@
       "code": "",
       "type": "site de la marque",
       "source": "https://www.sephora.fr/black-friday-exclu/"
+    },
+    {
+      "marque": "Courir",
+      "offre": "« Sneakers Friday » : jusqu'à -40 % sur un grand nombre de modèles",
+      "en_cours": true,
+      "debut": "",
+      "fin": "2026-12-07",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.bons-plans-malins.com/sneakers-friday-courir-jusqua-50-de-reduction-sur-plus-de-1000-articles-black-friday/?wpcd_coupon=1164544"
     }
   ],
   "secours": []
