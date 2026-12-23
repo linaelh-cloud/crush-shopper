@@ -203,5 +203,17 @@
     "vu_le": "2026-12-23",
     "nouveau_le": "2026-12-21"
   },
-  "_le": "2026-12-23T07:05:30Z"
+  "courir": {
+    "marque": "Courir",
+    "offre": "« Sneakers Friday » : jusqu'à -40 % sur un grand nombre de modèles",
+    "source": "https://www.bons-plans-malins.com/sneakers-friday-courir-jusqua-50-de-reduction-sur-plus-de-1000-articles-black-friday/?wpcd_coupon=1164544",
+    "type": "site de bons plans",
+    "en_cours": true,
+    "debut": "",
+    "fin": "2026-12-07",
+    "code": "",
+    "vu_le": "2026-12-23",
+    "nouveau_le": "2026-12-23"
+  },
+  "_le": "2026-12-23T17:05:56Z"
 }
