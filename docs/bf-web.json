@@ -1,15 +1,15 @@
 {
   "sephora": {
     "marque": "Sephora",
-    "offre": "-25 % sur une sélection maquillage, soin et cheveux ; -30 % parfums",
-    "source": "https://www.sephora.fr/black-Friday-all/",
+    "offre": "-25 % sur le maquillage hors Point Rouge",
+    "source": "https://www.sephora.fr/black-friday-maquillage-25/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
-    "code": "BF26PARF (-5 % sup. ",
+    "code": "",
     "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-20"
+    "nouveau_le": "2026-12-26"
   },
   "kérastase": {
     "marque": "Kérastase",
@@ -85,15 +85,15 @@
   },
   "charlotte tilbury": {
     "marque": "Charlotte Tilbury",
-    "offre": "2 produits iconiques pour le prix d'1 (-50 % sur le 2e)",
-    "source": "https://www.charlottetilbury.com/fr/secrets/charlotte-tilbury-2-pour-le-prix-d-1",
-    "type": "site de la marque",
+    "offre": "Jusqu'à -50 % sur une sélection de produits",
+    "source": "https://www.dealabs.com/bons-plans/50-sur-des-produits-charlotte-tillbury-offres-11-3460622",
+    "type": "site de bons plans",
     "en_cours": false,
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
     "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-15"
+    "nouveau_le": "2026-12-26"
   },
   "zalando": {
     "marque": "Zalando",
@@ -215,5 +215,5 @@
     "vu_le": "2026-12-26",
     "nouveau_le": "2026-12-23"
   },
-  "_le": "2026-12-26T07:05:29Z"
+  "_le": "2026-12-26T17:05:51Z"
 }
