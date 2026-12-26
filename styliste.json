@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-26T07:05:29Z",
+  "le": "2026-12-26T17:05:51Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -286,183 +286,23 @@
   "black_friday": [
     {
       "marque": "Sephora",
-      "offre": "-25 % sur une sélection maquillage, soin et cheveux ; -30 % parfums",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-29",
-      "code": "BF26PARF (-5 % sup. parfums)",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
-    },
-    {
-      "marque": "Dyson",
-      "offre": "-30 % sur une sélection (ex. Supersonic à 244,30 € au lieu de 349 €), chez Sephora",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-dyson/"
-    },
-    {
-      "marque": "ghd",
-      "offre": "-25 % sur une sélection (via Sephora), hors collection Cashmere",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "Kérastase",
-      "offre": "-25 % sur une sélection (via Sephora)",
+      "offre": "-25 % sur le maquillage hors Point Rouge",
       "en_cours": false,
       "debut": "2026-11-16",
       "fin": "2026-11-29",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "Galeries Lafayette",
-      "offre": "-30 % à -50 % sur mode et beauté, -10 % en plus sur une sélection",
-      "en_cours": false,
-      "debut": "2026-11-23",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.galerieslafayette.com/h/blackfriday"
-    },
-    {
-      "marque": "MAC Cosmetics",
-      "offre": "Sélection de maquillage à 14 € pièce (Black November)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de bons plans",
-      "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992"
-    },
-    {
-      "marque": "Huda Beauty",
-      "offre": "Pound Cake -20 % (31,92 € au lieu de 39,90 €) chez Sephora",
-      "en_cours": false,
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-Friday-all/"
+      "source": "https://www.sephora.fr/black-friday-maquillage-25/"
     },
     {
       "marque": "Charlotte Tilbury",
-      "offre": "2 produits iconiques pour le prix d'1 (-50 % sur le 2e)",
+      "offre": "Jusqu'à -50 % sur une sélection de produits",
       "en_cours": false,
       "debut": "",
       "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.charlottetilbury.com/fr/secrets/charlotte-tilbury-2-pour-le-prix-d-1"
-    },
-    {
-      "marque": "Zalando",
-      "offre": "Vos favoris jusqu'à -70 %",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.zalando.fr/black-friday/"
-    },
-    {
-      "marque": "Printemps",
-      "offre": "Jusqu'à -50 % sur une sélection mode, luxe, beauté et maison",
-      "en_cours": false,
-      "debut": "2026-11-17",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.printemps.com/fr/fr/black-friday/page/288"
-    },
-    {
-      "marque": "Gymshark",
-      "offre": "Jusqu'à -50 % sur tout le site, remise minimale de 30 %",
-      "en_cours": false,
-      "debut": "2026-11-15",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://support.gymshark.com/fr/articles/18311623-gymshark-black-friday-2026-faq"
-    },
-    {
-      "marque": "Nocibé",
-      "offre": "Jusqu'à -30 % sur une sélection",
-      "en_cours": false,
-      "debut": "",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.nocibe.fr/fr/c/black-friday/28"
-    },
-    {
-      "marque": "Kiko Milano",
-      "offre": "3 produits achetés = 3 offerts (3+3) sur toute la gamme",
-      "en_cours": false,
-      "debut": "",
-      "fin": "2026-11-30",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.kikocosmetics.com/fr-fr/promo/black-friday/"
-    },
-    {
-      "marque": "Sandro",
-      "offre": "Journées Privilèges : jusqu'à -40 % sur une sélection femme et homme",
-      "en_cours": false,
-      "debut": "2026-11-17",
-      "fin": "2026-12-01",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://fr.sandro-paris.com/fr/journees-privileges/femme/selections/40/"
-    },
-    {
-      "marque": "Olaplex",
-      "offre": "-20 % sur une sélection (via Sephora)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "2026-11-28",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
-    },
-    {
-      "marque": "Rare Beauty",
-      "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-exclu/"
-    },
-    {
-      "marque": "Fenty Beauty",
-      "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
-      "en_cours": false,
-      "debut": "",
-      "fin": "",
-      "code": "",
-      "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-exclu/"
-    },
-    {
-      "marque": "Courir",
-      "offre": "« Sneakers Friday » : jusqu'à -40 % sur un grand nombre de modèles",
-      "en_cours": true,
-      "debut": "",
-      "fin": "2026-12-07",
       "code": "",
       "type": "site de bons plans",
-      "source": "https://www.bons-plans-malins.com/sneakers-friday-courir-jusqua-50-de-reduction-sur-plus-de-1000-articles-black-friday/?wpcd_coupon=1164544"
+      "source": "https://www.dealabs.com/bons-plans/50-sur-des-produits-charlotte-tillbury-offres-11-3460622"
     }
   ],
   "secours": []
