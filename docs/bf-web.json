@@ -2,13 +2,13 @@
   "sephora": {
     "marque": "Sephora",
     "offre": "-25 % sur le maquillage hors Point Rouge",
-    "source": "https://www.sephora.fr/black-friday-maquillage-25/",
+    "source": "https://www.sephora.fr/black-friday-maquillage/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-26",
+    "vu_le": "2026-12-27",
     "nouveau_le": "2026-12-26"
   },
   "kérastase": {
@@ -92,7 +92,7 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-26",
+    "vu_le": "2026-12-27",
     "nouveau_le": "2026-12-26"
   },
   "zalando": {
@@ -215,5 +215,5 @@
     "vu_le": "2026-12-26",
     "nouveau_le": "2026-12-23"
   },
-  "_le": "2026-12-26T17:05:51Z"
+  "_le": "2026-12-27T07:05:35Z"
 }
