@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-26T17:05:51Z",
+  "le": "2026-12-27T07:05:35Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -281,6 +281,36 @@
       "prix": "",
       "genre": "même style",
       "pourquoi": "Nude rosé chaud et brillant, proche de ta Fleshpot."
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "M·A·C",
+      "nom": "Crayon à Lèvres",
+      "teinte_ou_couleur": "Chestnut",
+      "lien": "https://m.maccosmetics.fr/product/13852/340/produits/maquillage/levres/crayon-a-levres/crayon-a-levres?shade=Chestnut&pr_rd_page=3",
+      "prix": "26 €",
+      "genre": "même style",
+      "pourquoi": "Le brun fumé culte de MAC, cousin de ta Cork."
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "M·A·C",
+      "nom": "Crayon à Lèvres",
+      "teinte_ou_couleur": "Spice",
+      "lien": "https://maccosmetics.fr/product/13852/340/produits/maquillage/levres/crayon-a-levres/crayon-a-levres?pr_rd_page=3&shade=Spice",
+      "prix": "26 €",
+      "genre": "coup de cœur des filles",
+      "pourquoi": "Rose brun cannelle, le best-seller des filles aux lèvres 90s."
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Naketano",
+      "nom": "Veste en sweat zippée",
+      "teinte_ou_couleur": "Dark Olive",
+      "lien": "https://www.zalando.fr/naketano-veste-en-sweat-dark-olive-2na21j0kg-n11.html",
+      "prix": "",
+      "genre": "même style",
+      "pourquoi": "Même vert olive profond, coupe zippée sportswear."
     }
   ],
   "black_friday": [
@@ -292,7 +322,7 @@
       "fin": "2026-11-29",
       "code": "",
       "type": "site de la marque",
-      "source": "https://www.sephora.fr/black-friday-maquillage-25/"
+      "source": "https://www.sephora.fr/black-friday-maquillage/"
     },
     {
       "marque": "Charlotte Tilbury",
