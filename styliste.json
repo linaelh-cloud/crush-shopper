@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-28T17:05:26Z",
+  "le": "2026-12-29T07:20:00Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -301,6 +301,36 @@
       "prix": "",
       "genre": "même style",
       "pourquoi": "Même vert olive profond, coupe zippée sportswear."
+    },
+    {
+      "pour_url": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "marque": "Revlon",
+      "nom": "Crayon à lèvres",
+      "teinte_ou_couleur": "630 Nude/Marron",
+      "lien": "https://www.zalando.fr/revlon-crayon-a-levres-crayon-a-levres-630-nude-1re31e01h-c11.html",
+      "prix": "8,95 €",
+      "genre": "dupe",
+      "pourquoi": "Crayon brun nude abordable, proche de ton Cork pour dessiner le contour"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Nike Sportswear",
+      "nom": "Veste coupe-vent zippée",
+      "teinte_ou_couleur": "Light army / medium olive",
+      "lien": "https://www.zalando.fr/nike-sportswear-veste-legere-light-armymedium-oliveblack-ni122t0cb-m11.html",
+      "prix": "71,95 €",
+      "genre": "même style",
+      "pourquoi": "Même vert olive sportswear que ta veste Alo, zippée et légère"
+    },
+    {
+      "pour_url": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "marque": "Vans",
+      "nom": "McAvoy Zip Station",
+      "teinte_ou_couleur": "Olive",
+      "lien": "https://www.zalando.fr/vans-mcavoy-zip-station-veste-legere-olive-va222t05j-n11.html",
+      "prix": "46,95 €",
+      "genre": "même style",
+      "pourquoi": "Veste légère olive décontractée, version petit budget de ta veste"
     }
   ],
   "black_friday": [
@@ -323,6 +353,16 @@
       "code": "",
       "type": "site de bons plans",
       "source": "https://www.dealabs.com/bons-plans/50-sur-des-produits-charlotte-tillbury-offres-11-3460622"
+    },
+    {
+      "marque": "Nocibé",
+      "offre": "-30 % à -40 % sur des milliers de produits (cartes fidélité / nouveaux inscrits)",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.bons-plans-malins.com/black-friday-nocibe/"
     }
   ],
   "secours": []
