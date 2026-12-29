@@ -31,18 +31,18 @@
       "statut": "dispo"
     },
     {
-      "nom": "Rouge Pur Couture - N10 Nude Stiletto",
-      "lien": "https://www.notino.fr/yves-saint-laurent/rouge-pur-couture-rouge-a-levres/",
-      "photo": "https://cdn.notinoimg.com/order_2k/yves-saint-laurent/3614273945172_01-o/rouge-pur-couture___230904.jpg",
-      "prix": "44,90 €",
-      "marque": "Yves Saint Laurent",
+      "nom": "Rouge Opulent Satin Lipstick - N2 Bare Velvet",
+      "lien": "https://www.notino.fr/by-terry/rouge-opulent-satin-lipstick-rouge-a-levres-satine-rechargeable/",
+      "photo": "https://cdn.notinoimg.com/order_2k/by-terry/3700076462142_01-o/rouge-opulent-satin-lipstick___250401.jpg",
+      "prix": "39,86 €",
+      "marque": "By Terry",
       "boutique": "notino.fr",
       "genre": "même style",
-      "raison": "Nude satiné chic, dans la même famille que ta Modesty. · en rupture pour l'instant",
+      "raison": "Nude satiné rechargeable, très proche de ton rendu naturel.",
       "choisi_par_ia": true,
       "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty",
       "categorie": "Beauté",
-      "statut": "rupture"
+      "statut": "dispo"
     },
     {
       "nom": "Explicit Lipstick - Liaison 821",
@@ -159,7 +159,7 @@
     {
       "nom": "Ribbed Nulu Cropped Define Jacket - Roasted Brown",
       "lien": "https://www.eu.lululemon.com/en-lu/p/define-cropped-jacket-ribbed-nulu/prod11130154.html",
-      "photo": "https://images.lululemon.com/is/image/lululemon/LW3FYSS_052868_1?size=800,800",
+      "photo": "https://images.lululemon.com/is/image/lululemon/LW3HB6S_071150_1?size=800,800",
       "prix": "118 €",
       "marque": "lululemon",
       "boutique": "eu.lululemon.com",
@@ -243,7 +243,7 @@
     {
       "nom": "Define Jacket *Nulu - Cranberry Brown",
       "lien": "https://www.lululemon.fr/en-fr/p/define-jacket-nulu/prod11020158.html",
-      "photo": "https://images.lululemon.com/is/image/lululemon/LW3KJOS_071918_1?size=800,800",
+      "photo": "https://images.lululemon.com/is/image/lululemon/LW3KJOS_071917_1?size=800,800",
       "prix": "128 €",
       "marque": "lululemon",
       "boutique": "lululemon.fr",
@@ -281,9 +281,51 @@
       "pour": "https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot",
       "categorie": "Beauté",
       "statut": "rupture"
+    },
+    {
+      "nom": "Crayon à lèvres - 630 Nude/Marron",
+      "lien": "https://www.zalando.fr/revlon-crayon-a-levres-crayon-a-levres-630-nude-1re31e01h-c11.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/b7d598f9cb754082bba62eedc86a9995/dbfd00fd61eb49fe94a8429e9c6de961.jpg?imwidth=200&filter=packshot",
+      "prix": "8,95 €",
+      "marque": "Revlon",
+      "boutique": "zalando.fr",
+      "genre": "dupe",
+      "raison": "Crayon brun nude abordable, proche de ton Cork pour dessiner le contour · en rupture pour l'instant",
+      "choisi_par_ia": true,
+      "pour": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork",
+      "categorie": "Beauté",
+      "statut": "rupture"
+    },
+    {
+      "nom": "Veste coupe-vent zippée - Light army / medium olive",
+      "lien": "https://www.zalando.fr/nike-sportswear-veste-legere-light-armymedium-oliveblack-ni122t0cb-m11.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/0f07302507b84dacbe0907e3eebe8768/7b1f2bd0ec274d3f978ba4509c285ede.jpg?imwidth=200",
+      "prix": "71,95 €",
+      "marque": "Nike Sportswear",
+      "boutique": "zalando.fr",
+      "genre": "même style",
+      "raison": "Même vert olive sportswear que ta veste Alo, zippée et légère · en rupture pour l'instant",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "categorie": "Mode",
+      "statut": "rupture"
+    },
+    {
+      "nom": "McAvoy Zip Station - Olive",
+      "lien": "https://www.zalando.fr/vans-mcavoy-zip-station-veste-legere-olive-va222t05j-n11.html",
+      "photo": "https://img01.ztat.net/article/spp-media-p1/40dde6fa69d14614b224ea60a19314fa/3499f39206094c718a863043f53c0483.jpg?imwidth=200&filter=packshot",
+      "prix": "46,95 €",
+      "marque": "Vans",
+      "boutique": "zalando.fr",
+      "genre": "même style",
+      "raison": "Veste légère olive décontractée, version petit budget de ta veste",
+      "choisi_par_ia": true,
+      "pour": "https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711",
+      "categorie": "Mode",
+      "statut": "dispo"
     }
   ],
   "empreinte": "https://m.maccosmetics.fr/product/crayon-a-levres?shade=Cork#Cork|https://www.aloyoga.com/fr-fr/products/m4187r-performance-on-the-go-jacket-olive-tree?variant=50661911396711#Taille L|https://www.aloyoga.com/fr-fr/products/w4601r-scholar-knit-cropped-full-zip-jacket-espresso?utm_source=share&utm_campaign=pdp&utm_medium=ios_app#S|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Fleshpot#Teinte Fleshpot|https://www.maccosmetics.fr/product/m-a-cximal-sleek-satin-lipstick?shade=Modesty#Teinte Modesty|Alo,Lululemon,Dior",
-  "styliste_le": "2026-12-28T17:05:26Z",
-  "mise_a_jour": "28/12/2026 17:07 UTC"
+  "styliste_le": "2026-12-29T07:20:00Z",
+  "mise_a_jour": "29/12/2026 07:08 UTC"
 }
