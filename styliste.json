@@ -1,5 +1,5 @@
 {
-  "le": "2026-12-30T07:05:47Z",
+  "le": "2026-12-30T17:05:28Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -423,6 +423,36 @@
       "code": "",
       "type": "site de bons plans",
       "source": "https://www.lesbonsplansdenaima.fr/2026/11/25/black-friday-h-m.html"
+    },
+    {
+      "marque": "ghd",
+      "offre": "-25 % sur la gamme ghd (hors collection Cashmere) chez Sephora",
+      "en_cours": false,
+      "debut": "2026-11-16",
+      "fin": "2026-11-30",
+      "code": "",
+      "type": "autre",
+      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
+    },
+    {
+      "marque": "Kérastase",
+      "offre": "-25 % sur une sélection (sérums Genesis, huile Elixir Ultime) chez Sephora",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "autre",
+      "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/"
+    },
+    {
+      "marque": "Olaplex",
+      "offre": "-20 % sur une sélection Point Rouge chez Sephora",
+      "en_cours": false,
+      "debut": "",
+      "fin": "",
+      "code": "",
+      "type": "autre",
+      "source": "https://www.sephora.fr/black-friday-soin-cheveux-exclu/"
     }
   ],
   "secours": []
