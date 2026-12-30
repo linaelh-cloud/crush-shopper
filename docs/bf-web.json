@@ -107,5 +107,41 @@
     "vu_le": "2026-12-30",
     "nouveau_le": "2026-12-30"
   },
-  "_le": "2026-12-30T07:05:47Z"
+  "ghd": {
+    "marque": "ghd",
+    "offre": "-25 % sur la gamme ghd (hors collection Cashmere) chez Sephora",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
+    "type": "autre",
+    "en_cours": false,
+    "debut": "2026-11-16",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
+  },
+  "kérastase": {
+    "marque": "Kérastase",
+    "offre": "-25 % sur une sélection (sérums Genesis, huile Elixir Ultime) chez Sephora",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
+    "type": "autre",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
+  },
+  "olaplex": {
+    "marque": "Olaplex",
+    "offre": "-20 % sur une sélection Point Rouge chez Sephora",
+    "source": "https://www.sephora.fr/black-friday-soin-cheveux-exclu/",
+    "type": "autre",
+    "en_cours": false,
+    "debut": "",
+    "fin": "",
+    "code": "",
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
+  },
+  "_le": "2026-12-30T17:05:28Z"
 }
