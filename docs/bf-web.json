@@ -8,80 +8,8 @@
     "debut": "2026-11-16",
     "fin": "2026-11-29",
     "code": "",
-    "vu_le": "2026-12-29",
+    "vu_le": "2026-12-30",
     "nouveau_le": "2026-12-26"
-  },
-  "kérastase": {
-    "marque": "Kérastase",
-    "offre": "-25 % sur une sélection (via Sephora)",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-29",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-20"
-  },
-  "dyson": {
-    "marque": "Dyson",
-    "offre": "-30 % sur une sélection (ex. Supersonic à 244,30 € au lieu de 349 €), chez Sephora",
-    "source": "https://www.sephora.fr/black-friday-dyson/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-14"
-  },
-  "ghd": {
-    "marque": "ghd",
-    "offre": "-25 % sur une sélection (via Sephora), hors collection Cashmere",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-20"
-  },
-  "galeries lafayette": {
-    "marque": "Galeries Lafayette",
-    "offre": "-30 % à -50 % sur mode et beauté, -10 % en plus sur une sélection",
-    "source": "https://www.galerieslafayette.com/h/blackfriday",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-23",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-14"
-  },
-  "mac cosmetics": {
-    "marque": "MAC Cosmetics",
-    "offre": "Sélection de maquillage à 14 € pièce (Black November)",
-    "source": "https://www.dealabs.com/bons-plans/super-promo-sur-le-maquillage-mac-cosmetique-3447992",
-    "type": "site de bons plans",
-    "en_cours": false,
-    "debut": "",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-14"
-  },
-  "huda beauty": {
-    "marque": "Huda Beauty",
-    "offre": "Pound Cake -20 % (31,92 € au lieu de 39,90 €) chez Sephora",
-    "source": "https://www.sephora.fr/black-Friday-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-16",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-15"
   },
   "charlotte tilbury": {
     "marque": "Charlotte Tilbury",
@@ -92,44 +20,8 @@
     "debut": "",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-29",
+    "vu_le": "2026-12-30",
     "nouveau_le": "2026-12-26"
-  },
-  "zalando": {
-    "marque": "Zalando",
-    "offre": "Vos favoris jusqu'à -70 %",
-    "source": "https://www.zalando.fr/black-friday/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-15"
-  },
-  "printemps": {
-    "marque": "Printemps",
-    "offre": "Jusqu'à -50 % sur une sélection mode, luxe, beauté et maison",
-    "source": "https://www.printemps.com/fr/fr/black-friday/page/288",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-17",
-    "fin": "2026-11-30",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-16"
-  },
-  "gymshark": {
-    "marque": "Gymshark",
-    "offre": "Jusqu'à -50 % sur tout le site, remise minimale de 30 %",
-    "source": "https://support.gymshark.com/fr/articles/18311623-gymshark-black-friday-2026-faq",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-15",
-    "fin": "",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-16"
   },
   "nocibé": {
     "marque": "Nocibé",
@@ -140,7 +32,7 @@
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-29",
+    "vu_le": "2026-12-30",
     "nouveau_le": "2026-12-29"
   },
   "kiko milano": {
@@ -152,68 +44,68 @@
     "debut": "2026-11-30",
     "fin": "2026-11-30",
     "code": "",
-    "vu_le": "2026-12-29",
+    "vu_le": "2026-12-30",
     "nouveau_le": "2026-12-29"
   },
-  "sandro": {
-    "marque": "Sandro",
-    "offre": "Journées Privilèges : jusqu'à -40 % sur une sélection femme et homme",
-    "source": "https://fr.sandro-paris.com/fr/journees-privileges/femme/selections/40/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "2026-11-17",
-    "fin": "2026-12-01",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-18"
-  },
-  "olaplex": {
-    "marque": "Olaplex",
-    "offre": "-20 % sur une sélection (via Sephora)",
-    "source": "https://www.sephora.fr/black-friday-soin-cheveux-all/",
-    "type": "site de la marque",
-    "en_cours": false,
-    "debut": "",
-    "fin": "2026-11-28",
-    "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-20"
-  },
-  "rare beauty": {
-    "marque": "Rare Beauty",
-    "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
-    "source": "https://www.sephora.fr/black-friday-exclu/",
+  "mac cosmetics": {
+    "marque": "MAC Cosmetics",
+    "offre": "-30 % sur les coffrets de fêtes, -15 % de bienvenue sur le premier achat",
+    "source": "https://www.maccosmetics.fr/black-friday",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-21"
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
   },
-  "fenty beauty": {
-    "marque": "Fenty Beauty",
-    "offre": "-22 % en prolongation web Black Friday (chez Sephora, marques Point Rouge)",
-    "source": "https://www.sephora.fr/black-friday-exclu/",
+  "zalando": {
+    "marque": "Zalando",
+    "offre": "Jusqu'à -70 % sur une sélection (Nike, adidas…)",
+    "source": "https://www.zalando.fr/black-friday/nike/",
     "type": "site de la marque",
     "en_cours": false,
     "debut": "",
     "fin": "",
     "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-21"
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
   },
   "courir": {
     "marque": "Courir",
-    "offre": "« Sneakers Friday » : jusqu'à -40 % sur un grand nombre de modèles",
-    "source": "https://www.bons-plans-malins.com/sneakers-friday-courir-jusqua-50-de-reduction-sur-plus-de-1000-articles-black-friday/?wpcd_coupon=1164544",
+    "offre": "Black Weeks : jusqu'à -50 % sur une sélection",
+    "source": "https://blackfridayfrance.com/courir/",
     "type": "site de bons plans",
-    "en_cours": true,
-    "debut": "",
-    "fin": "2026-12-07",
+    "en_cours": false,
+    "debut": "2026-11-13",
+    "fin": "2026-12-01",
     "code": "",
-    "vu_le": "2026-12-26",
-    "nouveau_le": "2026-12-23"
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
   },
-  "_le": "2026-12-29T17:05:37Z"
+  "mango": {
+    "marque": "Mango",
+    "offre": "Jusqu'à -50 % sur une sélection",
+    "source": "https://www.lesbonsplansdenaima.fr/2026/11/22/black-friday-mango.html",
+    "type": "site de bons plans",
+    "en_cours": false,
+    "debut": "2026-11-22",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
+  },
+  "h&m": {
+    "marque": "H&M",
+    "offre": "-25 % sur tout le site dès 60 € d'achat (membres)",
+    "source": "https://www.lesbonsplansdenaima.fr/2026/11/25/black-friday-h-m.html",
+    "type": "site de bons plans",
+    "en_cours": false,
+    "debut": "2026-11-24",
+    "fin": "2026-11-30",
+    "code": "",
+    "vu_le": "2026-12-30",
+    "nouveau_le": "2026-12-30"
+  },
+  "_le": "2026-12-30T07:05:47Z"
 }
