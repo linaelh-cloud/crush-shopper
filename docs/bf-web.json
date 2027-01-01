@@ -179,5 +179,17 @@
     "vu_le": "2027-01-01",
     "nouveau_le": "2026-12-31"
   },
-  "_le": "2027-01-01T07:05:33Z"
+  "zara": {
+    "marque": "Zara",
+    "offre": "-40 % sur une sélection femme, homme et enfants",
+    "source": "https://www.dealabs.com/bons-plans/40-de-reduction-sur-une-selection-darticles-femme-homme-et-enfants-3470034",
+    "type": "site de bons plans",
+    "en_cours": false,
+    "debut": "2026-11-26",
+    "fin": "",
+    "code": "",
+    "vu_le": "2027-01-01",
+    "nouveau_le": "2027-01-01"
+  },
+  "_le": "2027-01-01T17:05:28Z"
 }
