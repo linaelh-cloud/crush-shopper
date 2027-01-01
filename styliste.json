@@ -1,5 +1,5 @@
 {
-  "le": "2027-01-01T07:05:33Z",
+  "le": "2027-01-01T17:05:28Z",
   "style": "Tu aimes les nudes rosés satinés, le retour des lèvres brun 90s et le sportswear chic olive ou espresso, en coupe cropped.",
   "idees": [
     {
@@ -493,6 +493,16 @@
       "code": "",
       "type": "autre",
       "source": "https://www.sephora.fr/black-friday-exclu/"
+    },
+    {
+      "marque": "Zara",
+      "offre": "-40 % sur une sélection femme, homme et enfants",
+      "en_cours": false,
+      "debut": "2026-11-26",
+      "fin": "",
+      "code": "",
+      "type": "site de bons plans",
+      "source": "https://www.dealabs.com/bons-plans/40-de-reduction-sur-une-selection-darticles-femme-homme-et-enfants-3470034"
     }
   ],
   "secours": []
